@@ -1,0 +1,9 @@
+node_modules/
+dist/
+standalone/
+reference/
+.codewhale/
+*.log
+/tmp/
+screenshots/
+elite3-web-standalone.zip

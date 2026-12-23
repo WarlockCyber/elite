@@ -1,0 +1,8595 @@
+[
+ {
+  "id": 0,
+  "name": "Coriolis",
+  "title": "Станция «Кориолис»",
+  "description": "Орбитальная станция типа «Кориолис». Стыковка через вращающийся входной колодец.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 160,
+  "laserChance": 0,
+  "vertexCount": 16,
+  "edgeCount": 28,
+  "normalCount": 14,
+  "maxSpeed": 0,
+  "maxEnergy": 240,
+  "bounty": 0,
+  "launchMask": 6,
+  "dotDistance": 120,
+  "verticesOffset": 46,
+  "edgesOffset": 106,
+  "normalsOffset": 168,
+  "flags": 0,
+  "normalScale": 0,
+  "laserVertex": 0,
+  "rating": 0,
+  "vertices": [
+   {
+    "x": 160,
+    "y": 0,
+    "z": 160,
+    "flags": 31,
+    "faces": [
+     8,
+     193
+    ]
+   },
+   {
+    "x": 160,
+    "y": 0,
+    "z": -160,
+    "flags": 62,
+    "faces": [
+     92,
+     150
+    ]
+   },
+   {
+    "x": -160,
+    "y": 0,
+    "z": 160,
+    "flags": 158,
+    "faces": [
+     40,
+     211
+    ]
+   },
+   {
+    "x": -160,
+    "y": 0,
+    "z": -160,
+    "flags": 190,
+    "faces": [
+     77,
+     151
+    ]
+   },
+   {
+    "x": 160,
+    "y": -160,
+    "z": 0,
+    "flags": 95,
+    "faces": [
+     160,
+     92
+    ]
+   },
+   {
+    "x": 160,
+    "y": 160,
+    "z": 0,
+    "flags": 30,
+    "faces": [
+     193,
+     107
+    ]
+   },
+   {
+    "x": -160,
+    "y": 160,
+    "z": 0,
+    "flags": 158,
+    "faces": [
+     210,
+     123
+    ]
+   },
+   {
+    "x": -160,
+    "y": -160,
+    "z": 0,
+    "flags": 222,
+    "faces": [
+     163,
+     77
+    ]
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "z": 160,
+    "flags": 31,
+    "faces": [
+     24,
+     178
+    ]
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "z": -160,
+    "flags": 62,
+    "faces": [
+     107,
+     151
+    ]
+   },
+   {
+    "x": 0,
+    "y": -160,
+    "z": 160,
+    "flags": 94,
+    "faces": [
+     8,
+     163
+    ]
+   },
+   {
+    "x": 0,
+    "y": -160,
+    "z": -160,
+    "flags": 126,
+    "faces": [
+     74,
+     149
+    ]
+   },
+   {
+    "x": 10,
+    "y": -30,
+    "z": 160,
+    "flags": 95,
+    "faces": [
+     136,
+     136
+    ]
+   },
+   {
+    "x": 10,
+    "y": 30,
+    "z": 160,
+    "flags": 30,
+    "faces": [
+     136,
+     136
+    ]
+   },
+   {
+    "x": -10,
+    "y": 30,
+    "z": 160,
+    "flags": 158,
+    "faces": [
+     136,
+     136
+    ]
+   },
+   {
+    "x": -10,
+    "y": -30,
+    "z": 160,
+    "flags": 222,
+    "faces": [
+     136,
+     136
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 10,
+    "b": 0,
+    "threshold": 31,
+    "faces": 8
+   },
+   {
+    "a": 8,
+    "b": 0,
+    "threshold": 31,
+    "faces": 24
+   },
+   {
+    "a": 2,
+    "b": 8,
+    "threshold": 31,
+    "faces": 40
+   },
+   {
+    "a": 10,
+    "b": 2,
+    "threshold": 31,
+    "faces": 56
+   },
+   {
+    "a": 10,
+    "b": 4,
+    "threshold": 31,
+    "faces": 160
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 192
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 31,
+    "faces": 193
+   },
+   {
+    "a": 8,
+    "b": 5,
+    "threshold": 31,
+    "faces": 177
+   },
+   {
+    "a": 6,
+    "b": 8,
+    "threshold": 31,
+    "faces": 178
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 210
+   },
+   {
+    "a": 7,
+    "b": 2,
+    "threshold": 31,
+    "faces": 211
+   },
+   {
+    "a": 10,
+    "b": 7,
+    "threshold": 31,
+    "faces": 163
+   },
+   {
+    "a": 11,
+    "b": 1,
+    "threshold": 31,
+    "faces": 149
+   },
+   {
+    "a": 1,
+    "b": 9,
+    "threshold": 31,
+    "faces": 150
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "threshold": 31,
+    "faces": 151
+   },
+   {
+    "a": 11,
+    "b": 3,
+    "threshold": 31,
+    "faces": 148
+   },
+   {
+    "a": 11,
+    "b": 4,
+    "threshold": 31,
+    "faces": 90
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "threshold": 31,
+    "faces": 92
+   },
+   {
+    "a": 1,
+    "b": 5,
+    "threshold": 31,
+    "faces": 108
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 31,
+    "faces": 107
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 31,
+    "faces": 123
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "threshold": 31,
+    "faces": 125
+   },
+   {
+    "a": 3,
+    "b": 7,
+    "threshold": 31,
+    "faces": 77
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 31,
+    "faces": 74
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 30,
+    "faces": 136
+   },
+   {
+    "a": 14,
+    "b": 13,
+    "threshold": 30,
+    "faces": 136
+   },
+   {
+    "a": 15,
+    "b": 14,
+    "threshold": 30,
+    "faces": 136
+   },
+   {
+    "a": 12,
+    "b": 15,
+    "threshold": 30,
+    "faces": 136
+   }
+  ],
+  "normals": [
+   {
+    "x": 107,
+    "y": -107,
+    "z": 107,
+    "flags": 95
+   },
+   {
+    "x": 107,
+    "y": 107,
+    "z": 107,
+    "flags": 30
+   },
+   {
+    "x": -107,
+    "y": 107,
+    "z": 107,
+    "flags": 158
+   },
+   {
+    "x": -107,
+    "y": -107,
+    "z": 107,
+    "flags": 222
+   },
+   {
+    "x": -107,
+    "y": -107,
+    "z": -107,
+    "flags": 254
+   },
+   {
+    "x": 107,
+    "y": -107,
+    "z": -107,
+    "flags": 126
+   },
+   {
+    "x": 107,
+    "y": 107,
+    "z": -107,
+    "flags": 62
+   },
+   {
+    "x": -107,
+    "y": 107,
+    "z": -107,
+    "flags": 190
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 160,
+    "flags": 31
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -160,
+    "flags": 62
+   },
+   {
+    "x": 0,
+    "y": -160,
+    "z": 0,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": 160,
+    "y": 0,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": -160,
+    "y": 0,
+    "z": 0,
+    "flags": 158
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "name": "Missile",
+  "title": "Ракета",
+  "description": "Управляемая ракета с боеголовкой. Наводится на выбранную цель.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 40,
+  "laserChance": 0,
+  "vertexCount": 17,
+  "edgeCount": 24,
+  "normalCount": 9,
+  "maxSpeed": 44,
+  "maxEnergy": 2,
+  "bounty": 0,
+  "launchMask": 0,
+  "dotDistance": 14,
+  "verticesOffset": 677,
+  "edgesOffset": 743,
+  "normalsOffset": 800,
+  "flags": 0,
+  "normalScale": 2,
+  "laserVertex": 0,
+  "rating": 336,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 68,
+    "flags": 31,
+    "faces": [
+     32,
+     49
+    ]
+   },
+   {
+    "x": 8,
+    "y": -8,
+    "z": 36,
+    "flags": 95,
+    "faces": [
+     18,
+     100
+    ]
+   },
+   {
+    "x": 8,
+    "y": 8,
+    "z": 36,
+    "flags": 30,
+    "faces": [
+     49,
+     116
+    ]
+   },
+   {
+    "x": -8,
+    "y": 8,
+    "z": 36,
+    "flags": 158,
+    "faces": [
+     48,
+     118
+    ]
+   },
+   {
+    "x": -8,
+    "y": -8,
+    "z": 36,
+    "flags": 222,
+    "faces": [
+     32,
+     86
+    ]
+   },
+   {
+    "x": 8,
+    "y": 8,
+    "z": -44,
+    "flags": 63,
+    "faces": [
+     116,
+     136
+    ]
+   },
+   {
+    "x": 8,
+    "y": -8,
+    "z": -44,
+    "flags": 126,
+    "faces": [
+     100,
+     136
+    ]
+   },
+   {
+    "x": -8,
+    "y": -8,
+    "z": -44,
+    "flags": 254,
+    "faces": [
+     86,
+     136
+    ]
+   },
+   {
+    "x": -8,
+    "y": 8,
+    "z": -44,
+    "flags": 190,
+    "faces": [
+     117,
+     136
+    ]
+   },
+   {
+    "x": 12,
+    "y": 12,
+    "z": -44,
+    "flags": 41,
+    "faces": [
+     116,
+     136
+    ]
+   },
+   {
+    "x": 12,
+    "y": -12,
+    "z": -44,
+    "flags": 104,
+    "faces": [
+     100,
+     136
+    ]
+   },
+   {
+    "x": -12,
+    "y": -12,
+    "z": -44,
+    "flags": 232,
+    "faces": [
+     86,
+     136
+    ]
+   },
+   {
+    "x": -12,
+    "y": 12,
+    "z": -44,
+    "flags": 168,
+    "faces": [
+     117,
+     136
+    ]
+   },
+   {
+    "x": -8,
+    "y": 8,
+    "z": -12,
+    "flags": 169,
+    "faces": [
+     117,
+     119
+    ]
+   },
+   {
+    "x": -8,
+    "y": -8,
+    "z": -12,
+    "flags": 232,
+    "faces": [
+     86,
+     85
+    ]
+   },
+   {
+    "x": 8,
+    "y": 8,
+    "z": -12,
+    "flags": 40,
+    "faces": [
+     116,
+     119
+    ]
+   },
+   {
+    "x": 8,
+    "y": -8,
+    "z": -12,
+    "flags": 104,
+    "faces": [
+     100,
+     102
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 18
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 4,
+    "b": 1,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 6,
+    "b": 1,
+    "threshold": 31,
+    "faces": 70
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 31,
+    "faces": 71
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 31,
+    "faces": 5
+   },
+   {
+    "a": 7,
+    "b": 4,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 8,
+    "b": 5,
+    "threshold": 31,
+    "faces": 120
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 87
+   },
+   {
+    "a": 7,
+    "b": 6,
+    "threshold": 31,
+    "faces": 104
+   },
+   {
+    "a": 8,
+    "b": 7,
+    "threshold": 31,
+    "faces": 88
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 9,
+    "faces": 120
+   },
+   {
+    "a": 10,
+    "b": 6,
+    "threshold": 9,
+    "faces": 104
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 9,
+    "faces": 104
+   },
+   {
+    "a": 12,
+    "b": 8,
+    "threshold": 9,
+    "faces": 120
+   },
+   {
+    "a": 15,
+    "b": 9,
+    "threshold": 9,
+    "faces": 71
+   },
+   {
+    "a": 14,
+    "b": 11,
+    "threshold": 9,
+    "faces": 86
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 9,
+    "faces": 117
+   },
+   {
+    "a": 10,
+    "b": 16,
+    "threshold": 9,
+    "faces": 70
+   }
+  ],
+  "normals": [
+   {
+    "x": -64,
+    "y": 0,
+    "z": 16,
+    "flags": 159
+   },
+   {
+    "x": 64,
+    "y": 0,
+    "z": 16,
+    "flags": 30
+   },
+   {
+    "x": 0,
+    "y": -64,
+    "z": 16,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": 64,
+    "z": 16,
+    "flags": 30
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": -32,
+    "y": 0,
+    "z": 0,
+    "flags": 158
+   },
+   {
+    "x": 0,
+    "y": -32,
+    "z": 0,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": 32,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -176,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "EscapePod",
+  "title": "Спасательная капсула",
+  "description": "Спасательная капсула. Автоматически доставляет пилота на станцию.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 32,
+  "collision": 16,
+  "laserChance": 0,
+  "vertexCount": 4,
+  "edgeCount": 6,
+  "normalCount": 4,
+  "maxSpeed": 8,
+  "maxEnergy": 17,
+  "bounty": 0,
+  "launchMask": 0,
+  "dotDistance": 8,
+  "verticesOffset": 801,
+  "edgesOffset": 822,
+  "normalsOffset": 840,
+  "flags": 1,
+  "normalScale": 4,
+  "laserVertex": 0,
+  "rating": 50,
+  "vertices": [
+   {
+    "x": -7,
+    "y": 0,
+    "z": 36,
+    "flags": 159,
+    "faces": [
+     18,
+     51
+    ]
+   },
+   {
+    "x": -7,
+    "y": -14,
+    "z": -12,
+    "flags": 255,
+    "faces": [
+     2,
+     51
+    ]
+   },
+   {
+    "x": -7,
+    "y": 14,
+    "z": -12,
+    "flags": 190,
+    "faces": [
+     1,
+     51
+    ]
+   },
+   {
+    "x": 21,
+    "y": 0,
+    "z": 0,
+    "flags": 31,
+    "faces": [
+     1,
+     34
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 18
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 2
+   }
+  ],
+  "normals": [
+   {
+    "x": 52,
+    "y": 0,
+    "z": -122,
+    "flags": 63
+   },
+   {
+    "x": 39,
+    "y": 103,
+    "z": 30,
+    "flags": 31
+   },
+   {
+    "x": 39,
+    "y": -103,
+    "z": 30,
+    "flags": 94
+   },
+   {
+    "x": -112,
+    "y": 0,
+    "z": 0,
+    "flags": 159
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Alloys",
+  "title": "Сплав",
+  "description": "Обломки сплавов. Подбираются грузовым ковшом.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 128,
+  "collision": 10,
+  "laserChance": 0,
+  "vertexCount": 4,
+  "edgeCount": 4,
+  "normalCount": 0,
+  "maxSpeed": 16,
+  "maxEnergy": 16,
+  "bounty": 0,
+  "launchMask": 0,
+  "dotDistance": 12,
+  "verticesOffset": 830,
+  "edgesOffset": 854,
+  "normalsOffset": 0,
+  "flags": 0,
+  "normalScale": 3,
+  "laserVertex": 0,
+  "rating": 32,
+  "vertices": [
+   {
+    "x": -15,
+    "y": -22,
+    "z": -9,
+    "flags": 255,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -15,
+    "y": 38,
+    "z": -9,
+    "flags": 191,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 19,
+    "y": 32,
+    "z": 11,
+    "flags": 21,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 10,
+    "y": -46,
+    "z": 6,
+    "flags": 85,
+    "faces": [
+     255,
+     255
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 255
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 17,
+    "faces": 255
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 21,
+    "faces": 255
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 17,
+    "faces": 255
+   }
+  ],
+  "normals": []
+ },
+ {
+  "id": 4,
+  "name": "Cargo",
+  "title": "Грузовой контейнер",
+  "description": "Грузовой контейнер с товарами. Подбирается грузовым ковшом.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 20,
+  "laserChance": 0,
+  "vertexCount": 10,
+  "edgeCount": 15,
+  "normalCount": 7,
+  "maxSpeed": 15,
+  "maxEnergy": 17,
+  "bounty": 0,
+  "launchMask": 0,
+  "dotDistance": 12,
+  "verticesOffset": 845,
+  "edgesOffset": 884,
+  "normalsOffset": 920,
+  "flags": 0,
+  "normalScale": 2,
+  "laserVertex": 0,
+  "rating": 31,
+  "vertices": [
+   {
+    "x": -24,
+    "y": -13,
+    "z": 9,
+    "flags": 223,
+    "faces": [
+     35,
+     17
+    ]
+   },
+   {
+    "x": -24,
+    "y": -13,
+    "z": -9,
+    "flags": 254,
+    "faces": [
+     66,
+     17
+    ]
+   },
+   {
+    "x": 24,
+    "y": -13,
+    "z": 9,
+    "flags": 94,
+    "faces": [
+     48,
+     34
+    ]
+   },
+   {
+    "x": 24,
+    "y": -13,
+    "z": -9,
+    "flags": 126,
+    "faces": [
+     32,
+     68
+    ]
+   },
+   {
+    "x": 24,
+    "y": 16,
+    "z": 0,
+    "flags": 31,
+    "faces": [
+     96,
+     85
+    ]
+   },
+   {
+    "x": -24,
+    "y": 16,
+    "z": 0,
+    "flags": 158,
+    "faces": [
+     86,
+     17
+    ]
+   },
+   {
+    "x": -24,
+    "y": 5,
+    "z": 15,
+    "flags": 159,
+    "faces": [
+     54,
+     17
+    ]
+   },
+   {
+    "x": -24,
+    "y": 5,
+    "z": -15,
+    "flags": 190,
+    "faces": [
+     84,
+     17
+    ]
+   },
+   {
+    "x": 24,
+    "y": 5,
+    "z": 15,
+    "flags": 30,
+    "faces": [
+     96,
+     51
+    ]
+   },
+   {
+    "x": 24,
+    "y": 5,
+    "z": -15,
+    "flags": 62,
+    "faces": [
+     64,
+     85
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 6
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 9,
+    "b": 4,
+    "threshold": 31,
+    "faces": 5
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 8,
+    "b": 6,
+    "threshold": 31,
+    "faces": 54
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 36
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 31,
+    "faces": 22
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 18
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 7,
+    "b": 5,
+    "threshold": 31,
+    "faces": 21
+   }
+  ],
+  "normals": [
+   {
+    "x": 96,
+    "y": 0,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": -96,
+    "y": 0,
+    "z": 0,
+    "flags": 158
+   },
+   {
+    "x": 0,
+    "y": -51,
+    "z": 0,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": -18,
+    "z": 48,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": -18,
+    "z": -48,
+    "flags": 126
+   },
+   {
+    "x": 0,
+    "y": 41,
+    "z": -30,
+    "flags": 63
+   },
+   {
+    "x": 0,
+    "y": 41,
+    "z": 30,
+    "flags": 30
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Minerals",
+  "title": "Минеральный обломок",
+  "description": "Минеральный обломок. Подбирается грузовым ковшом.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 176,
+  "collision": 16,
+  "laserChance": 0,
+  "vertexCount": 4,
+  "edgeCount": 6,
+  "normalCount": 4,
+  "maxSpeed": 10,
+  "maxEnergy": 20,
+  "bounty": 0,
+  "launchMask": 0,
+  "dotDistance": 10,
+  "verticesOffset": 916,
+  "edgesOffset": 753,
+  "normalsOffset": 940,
+  "flags": 0,
+  "normalScale": 5,
+  "laserVertex": 0,
+  "rating": 30,
+  "vertices": [
+   {
+    "x": -24,
+    "y": -25,
+    "z": 16,
+    "flags": 223,
+    "faces": [
+     18,
+     51
+    ]
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "z": -10,
+    "flags": 63,
+    "faces": [
+     2,
+     51
+    ]
+   },
+   {
+    "x": 11,
+    "y": -6,
+    "z": 2,
+    "flags": 95,
+    "faces": [
+     1,
+     51
+    ]
+   },
+   {
+    "x": 12,
+    "y": 42,
+    "z": 7,
+    "flags": 31,
+    "faces": [
+     1,
+     34
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 18
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 2
+   }
+  ],
+  "normals": [
+   {
+    "x": 177,
+    "y": 12,
+    "z": -148,
+    "flags": 63
+   },
+   {
+    "x": 100,
+    "y": -25,
+    "z": 213,
+    "flags": 95
+   },
+   {
+    "x": -202,
+    "y": 104,
+    "z": -34,
+    "flags": 191
+   },
+   {
+    "x": -2,
+    "y": -51,
+    "z": -74,
+    "flags": 255
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Asteroid",
+  "title": "Астероид",
+  "description": "Каменный астероид. Разрушается лазером, оставляя минералы.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 80,
+  "laserChance": 0,
+  "vertexCount": 9,
+  "edgeCount": 21,
+  "normalCount": 14,
+  "maxSpeed": 30,
+  "maxEnergy": 60,
+  "bounty": 5,
+  "launchMask": 0,
+  "dotDistance": 50,
+  "verticesOffset": 933,
+  "edgesOffset": 984,
+  "normalsOffset": 1032,
+  "flags": 0,
+  "normalScale": 1,
+  "laserVertex": 0,
+  "rating": 47,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 80,
+    "z": 0,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": -80,
+    "z": 0,
+    "flags": 94,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -80,
+    "y": -10,
+    "z": 0,
+    "flags": 223,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 70,
+    "y": -40,
+    "z": 0,
+    "flags": 95,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 60,
+    "y": 50,
+    "z": 0,
+    "flags": 31,
+    "faces": [
+     101,
+     220
+    ]
+   },
+   {
+    "x": 50,
+    "y": 0,
+    "z": 60,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -40,
+    "y": 0,
+    "z": 70,
+    "flags": 159,
+    "faces": [
+     16,
+     50
+    ]
+   },
+   {
+    "x": 0,
+    "y": 30,
+    "z": -75,
+    "flags": 63,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": -50,
+    "z": -60,
+    "flags": 127,
+    "faces": [
+     152,
+     186
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 39
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 109
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 31,
+    "faces": 92
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 75
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 58
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 6,
+    "b": 1,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 31,
+    "faces": 6
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 138
+   },
+   {
+    "a": 7,
+    "b": 2,
+    "threshold": 31,
+    "faces": 120
+   },
+   {
+    "a": 7,
+    "b": 0,
+    "threshold": 31,
+    "faces": 125
+   },
+   {
+    "a": 7,
+    "b": 4,
+    "threshold": 31,
+    "faces": 205
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 8,
+    "b": 1,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 8,
+    "b": 7,
+    "threshold": 31,
+    "faces": 137
+   }
+  ],
+  "normals": [
+   {
+    "x": 9,
+    "y": 66,
+    "z": 81,
+    "flags": 31
+   },
+   {
+    "x": 9,
+    "y": -66,
+    "z": 81,
+    "flags": 94
+   },
+   {
+    "x": -72,
+    "y": 64,
+    "z": 31,
+    "flags": 159
+   },
+   {
+    "x": -64,
+    "y": -73,
+    "z": 47,
+    "flags": 223
+   },
+   {
+    "x": 45,
+    "y": -79,
+    "z": 65,
+    "flags": 95
+   },
+   {
+    "x": 135,
+    "y": 15,
+    "z": 35,
+    "flags": 31
+   },
+   {
+    "x": 38,
+    "y": 76,
+    "z": 70,
+    "flags": 31
+   },
+   {
+    "x": -66,
+    "y": 59,
+    "z": -39,
+    "flags": 191
+   },
+   {
+    "x": -67,
+    "y": -15,
+    "z": -80,
+    "flags": 255
+   },
+   {
+    "x": 66,
+    "y": -14,
+    "z": -75,
+    "flags": 127
+   },
+   {
+    "x": -70,
+    "y": -80,
+    "z": -40,
+    "flags": 255
+   },
+   {
+    "x": 58,
+    "y": -102,
+    "z": -51,
+    "flags": 127
+   },
+   {
+    "x": 81,
+    "y": 9,
+    "z": -67,
+    "flags": 63
+   },
+   {
+    "x": 47,
+    "y": 94,
+    "z": -63,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "AsteroidArmed",
+  "title": "Вооружённый астероид",
+  "description": "Астероид с пусковыми шахтами. Опасная цель.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 7,
+  "collision": 80,
+  "laserChance": 80,
+  "vertexCount": 9,
+  "edgeCount": 21,
+  "normalCount": 14,
+  "maxSpeed": 30,
+  "maxEnergy": 180,
+  "bounty": 0,
+  "launchMask": 83,
+  "dotDistance": 50,
+  "verticesOffset": 910,
+  "edgesOffset": 961,
+  "normalsOffset": 1009,
+  "flags": 161,
+  "normalScale": 1,
+  "laserVertex": 0,
+  "rating": 303,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 80,
+    "z": 0,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": -80,
+    "z": 0,
+    "flags": 94,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -80,
+    "y": -10,
+    "z": 0,
+    "flags": 223,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 70,
+    "y": -40,
+    "z": 0,
+    "flags": 95,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 60,
+    "y": 50,
+    "z": 0,
+    "flags": 31,
+    "faces": [
+     101,
+     220
+    ]
+   },
+   {
+    "x": 50,
+    "y": 0,
+    "z": 60,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -40,
+    "y": 0,
+    "z": 70,
+    "flags": 159,
+    "faces": [
+     16,
+     50
+    ]
+   },
+   {
+    "x": 0,
+    "y": 30,
+    "z": -75,
+    "flags": 63,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": -50,
+    "z": -60,
+    "flags": 127,
+    "faces": [
+     152,
+     186
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 39
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 109
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 31,
+    "faces": 92
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 75
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 58
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 6,
+    "b": 1,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 31,
+    "faces": 6
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 138
+   },
+   {
+    "a": 7,
+    "b": 2,
+    "threshold": 31,
+    "faces": 120
+   },
+   {
+    "a": 7,
+    "b": 0,
+    "threshold": 31,
+    "faces": 125
+   },
+   {
+    "a": 7,
+    "b": 4,
+    "threshold": 31,
+    "faces": 205
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 8,
+    "b": 1,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 8,
+    "b": 7,
+    "threshold": 31,
+    "faces": 137
+   }
+  ],
+  "normals": [
+   {
+    "x": 9,
+    "y": 66,
+    "z": 81,
+    "flags": 31
+   },
+   {
+    "x": 9,
+    "y": -66,
+    "z": 81,
+    "flags": 94
+   },
+   {
+    "x": -72,
+    "y": 64,
+    "z": 31,
+    "flags": 159
+   },
+   {
+    "x": -64,
+    "y": -73,
+    "z": 47,
+    "flags": 223
+   },
+   {
+    "x": 45,
+    "y": -79,
+    "z": 65,
+    "flags": 95
+   },
+   {
+    "x": 135,
+    "y": 15,
+    "z": 35,
+    "flags": 31
+   },
+   {
+    "x": 38,
+    "y": 76,
+    "z": 70,
+    "flags": 31
+   },
+   {
+    "x": -66,
+    "y": 59,
+    "z": -39,
+    "flags": 191
+   },
+   {
+    "x": -67,
+    "y": -15,
+    "z": -80,
+    "flags": 255
+   },
+   {
+    "x": 66,
+    "y": -14,
+    "z": -75,
+    "flags": 127
+   },
+   {
+    "x": -70,
+    "y": -80,
+    "z": -40,
+    "flags": 255
+   },
+   {
+    "x": 58,
+    "y": -102,
+    "z": -51,
+    "flags": 127
+   },
+   {
+    "x": 81,
+    "y": 9,
+    "z": -67,
+    "flags": 63
+   },
+   {
+    "x": 47,
+    "y": 94,
+    "z": -63,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Viper",
+  "title": "Полицейский Viper",
+  "description": "Полицейский корабль Галактической Федерации.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 75,
+  "laserChance": 120,
+  "vertexCount": 15,
+  "edgeCount": 20,
+  "normalCount": 7,
+  "maxSpeed": 32,
+  "maxEnergy": 140,
+  "bounty": 0,
+  "launchMask": 2,
+  "dotDistance": 23,
+  "verticesOffset": 1039,
+  "edgesOffset": 1102,
+  "normalsOffset": 1150,
+  "flags": 194,
+  "normalScale": 1,
+  "laserVertex": 0,
+  "rating": 80,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 72,
+    "flags": 31,
+    "faces": [
+     33,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "z": 24,
+    "flags": 31,
+    "faces": [
+     22,
+     34
+    ]
+   },
+   {
+    "x": 0,
+    "y": -16,
+    "z": 24,
+    "flags": 94,
+    "faces": [
+     67,
+     85
+    ]
+   },
+   {
+    "x": 48,
+    "y": 0,
+    "z": -24,
+    "flags": 63,
+    "faces": [
+     66,
+     255
+    ]
+   },
+   {
+    "x": -48,
+    "y": 0,
+    "z": -24,
+    "flags": 190,
+    "faces": [
+     49,
+     0
+    ]
+   },
+   {
+    "x": 24,
+    "y": -16,
+    "z": -24,
+    "flags": 127,
+    "faces": [
+     84,
+     0
+    ]
+   },
+   {
+    "x": -24,
+    "y": -16,
+    "z": -24,
+    "flags": 254,
+    "faces": [
+     53,
+     0
+    ]
+   },
+   {
+    "x": 24,
+    "y": 16,
+    "z": -24,
+    "flags": 62,
+    "faces": [
+     38,
+     0
+    ]
+   },
+   {
+    "x": -24,
+    "y": 16,
+    "z": -24,
+    "flags": 190,
+    "faces": [
+     22,
+     0
+    ]
+   },
+   {
+    "x": -32,
+    "y": 0,
+    "z": -24,
+    "flags": 179,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": -24,
+    "flags": 50,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 8,
+    "y": 8,
+    "z": -24,
+    "flags": 51,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": -8,
+    "y": 8,
+    "z": -24,
+    "flags": 178,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": -8,
+    "y": -8,
+    "z": -24,
+    "flags": 242,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 8,
+    "y": -8,
+    "z": -24,
+    "flags": 114,
+    "faces": [
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 36
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 8,
+    "b": 7,
+    "threshold": 31,
+    "faces": 6
+   },
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 30,
+    "faces": 18
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 30,
+    "faces": 52
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "threshold": 30,
+    "faces": 38
+   },
+   {
+    "a": 8,
+    "b": 1,
+    "threshold": 30,
+    "faces": 22
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 30,
+    "faces": 69
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 30,
+    "faces": 53
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 30,
+    "faces": 5
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "threshold": 30,
+    "faces": 3
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 30,
+    "faces": 4
+   },
+   {
+    "a": 12,
+    "b": 9,
+    "threshold": 19,
+    "faces": 0
+   },
+   {
+    "a": 13,
+    "b": 9,
+    "threshold": 19,
+    "faces": 0
+   },
+   {
+    "a": 11,
+    "b": 10,
+    "threshold": 19,
+    "faces": 0
+   },
+   {
+    "a": 14,
+    "b": 10,
+    "threshold": 19,
+    "faces": 0
+   },
+   {
+    "a": 14,
+    "b": 11,
+    "threshold": 16,
+    "faces": 0
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 16,
+    "faces": 0
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": -48,
+    "flags": 63
+   },
+   {
+    "x": -22,
+    "y": 33,
+    "z": 11,
+    "flags": 159
+   },
+   {
+    "x": 22,
+    "y": 33,
+    "z": 11,
+    "flags": 30
+   },
+   {
+    "x": -22,
+    "y": -33,
+    "z": 11,
+    "flags": 222
+   },
+   {
+    "x": 22,
+    "y": -33,
+    "z": 11,
+    "flags": 94
+   },
+   {
+    "x": 0,
+    "y": -32,
+    "z": 0,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": 32,
+    "z": 0,
+    "flags": 30
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "CobraTrader",
+  "title": "Торговая Cobra Mk III",
+  "description": "Торговая Cobra Mk III — самый распространённый корабль галактики.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 3,
+  "collision": 95,
+  "laserChance": 140,
+  "vertexCount": 28,
+  "edgeCount": 38,
+  "normalCount": 13,
+  "maxSpeed": 28,
+  "maxEnergy": 150,
+  "bounty": 0,
+  "launchMask": 4,
+  "dotDistance": 50,
+  "verticesOffset": 1143,
+  "edgesOffset": 1281,
+  "normalsOffset": 1364,
+  "flags": 160,
+  "normalScale": 1,
+  "laserVertex": 21,
+  "rating": 640,
+  "vertices": [
+   {
+    "x": 32,
+    "y": 0,
+    "z": 76,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -32,
+    "y": 0,
+    "z": 76,
+    "flags": 158,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 26,
+    "z": 24,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -120,
+    "y": -3,
+    "z": -8,
+    "flags": 255,
+    "faces": [
+     115,
+     255
+    ]
+   },
+   {
+    "x": 120,
+    "y": -3,
+    "z": -8,
+    "flags": 126,
+    "faces": [
+     132,
+     204
+    ]
+   },
+   {
+    "x": -88,
+    "y": 16,
+    "z": -40,
+    "flags": 191,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 88,
+    "y": 16,
+    "z": -40,
+    "flags": 62,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 128,
+    "y": -8,
+    "z": -40,
+    "flags": 127,
+    "faces": [
+     152,
+     204
+    ]
+   },
+   {
+    "x": -128,
+    "y": -8,
+    "z": -40,
+    "flags": 254,
+    "faces": [
+     151,
+     170
+    ]
+   },
+   {
+    "x": 0,
+    "y": 26,
+    "z": -40,
+    "flags": 63,
+    "faces": [
+     101,
+     153
+    ]
+   },
+   {
+    "x": -32,
+    "y": -24,
+    "z": -40,
+    "flags": 255,
+    "faces": [
+     169,
+     187
+    ]
+   },
+   {
+    "x": 32,
+    "y": -24,
+    "z": -40,
+    "flags": 126,
+    "faces": [
+     185,
+     204
+    ]
+   },
+   {
+    "x": -36,
+    "y": 8,
+    "z": -40,
+    "flags": 181,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -8,
+    "y": 12,
+    "z": -40,
+    "flags": 181,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 8,
+    "y": 12,
+    "z": -40,
+    "flags": 52,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 36,
+    "y": 8,
+    "z": -40,
+    "flags": 53,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 36,
+    "y": -12,
+    "z": -40,
+    "flags": 117,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 8,
+    "y": -16,
+    "z": -40,
+    "flags": 117,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -8,
+    "y": -16,
+    "z": -40,
+    "flags": 244,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -36,
+    "y": -12,
+    "z": -40,
+    "flags": 245,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 76,
+    "flags": 7,
+    "faces": [
+     0,
+     11
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 90,
+    "flags": 31,
+    "faces": [
+     0,
+     255
+    ]
+   },
+   {
+    "x": -80,
+    "y": -6,
+    "z": -40,
+    "flags": 233,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -80,
+    "y": 6,
+    "z": -40,
+    "flags": 168,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -88,
+    "y": 0,
+    "z": -40,
+    "flags": 167,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 88,
+    "y": 0,
+    "z": -40,
+    "flags": 38,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 80,
+    "y": 6,
+    "z": -40,
+    "flags": 41,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 80,
+    "y": -6,
+    "z": -40,
+    "flags": 104,
+    "faces": [
+     153,
+     153
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 11
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 76
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 58
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 122
+   },
+   {
+    "a": 7,
+    "b": 4,
+    "threshold": 31,
+    "faces": 140
+   },
+   {
+    "a": 7,
+    "b": 6,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 31,
+    "faces": 105
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 8,
+    "b": 5,
+    "threshold": 31,
+    "faces": 121
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 31,
+    "faces": 21
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 10,
+    "b": 8,
+    "threshold": 31,
+    "faces": 154
+   },
+   {
+    "a": 11,
+    "b": 10,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 10,
+    "b": 1,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 11,
+    "b": 0,
+    "threshold": 31,
+    "faces": 188
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 29,
+    "faces": 19
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 29,
+    "faces": 36
+   },
+   {
+    "a": 9,
+    "b": 2,
+    "threshold": 29,
+    "faces": 86
+   },
+   {
+    "a": 21,
+    "b": 20,
+    "threshold": 7,
+    "faces": 11
+   },
+   {
+    "a": 24,
+    "b": 22,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 24,
+    "b": 23,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 26,
+    "b": 25,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 27,
+    "b": 25,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 15,
+    "b": 14,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 17,
+    "b": 16,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 19,
+    "b": 18,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 14,
+    "b": 17,
+    "threshold": 17,
+    "faces": 153
+   },
+   {
+    "a": 15,
+    "b": 16,
+    "threshold": 19,
+    "faces": 153
+   },
+   {
+    "a": 13,
+    "b": 18,
+    "threshold": 19,
+    "faces": 153
+   },
+   {
+    "a": 12,
+    "b": 19,
+    "threshold": 19,
+    "faces": 153
+   },
+   {
+    "a": 23,
+    "b": 22,
+    "threshold": 9,
+    "faces": 153
+   },
+   {
+    "a": 27,
+    "b": 26,
+    "threshold": 9,
+    "faces": 153
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 62,
+    "z": 31,
+    "flags": 31
+   },
+   {
+    "x": -18,
+    "y": 55,
+    "z": 16,
+    "flags": 159
+   },
+   {
+    "x": 18,
+    "y": 55,
+    "z": 16,
+    "flags": 30
+   },
+   {
+    "x": -16,
+    "y": 52,
+    "z": 14,
+    "flags": 159
+   },
+   {
+    "x": 16,
+    "y": 52,
+    "z": 14,
+    "flags": 30
+   },
+   {
+    "x": -14,
+    "y": 47,
+    "z": 0,
+    "flags": 159
+   },
+   {
+    "x": 14,
+    "y": 47,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": -61,
+    "y": 102,
+    "z": 0,
+    "flags": 159
+   },
+   {
+    "x": 61,
+    "y": 102,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -80,
+    "flags": 63
+   },
+   {
+    "x": -7,
+    "y": -42,
+    "z": 9,
+    "flags": 223
+   },
+   {
+    "x": 0,
+    "y": -30,
+    "z": 6,
+    "flags": 95
+   },
+   {
+    "x": 7,
+    "y": -42,
+    "z": 9,
+    "flags": 95
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "PythonTrader",
+  "title": "Торговый Python",
+  "description": "Тяжёлый торговый корабль Python.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 5,
+  "collision": 80,
+  "laserChance": 130,
+  "vertexCount": 11,
+  "edgeCount": 26,
+  "normalCount": 13,
+  "maxSpeed": 20,
+  "maxEnergy": 250,
+  "bounty": 0,
+  "launchMask": 19,
+  "dotDistance": 40,
+  "verticesOffset": 1381,
+  "edgesOffset": 1432,
+  "normalsOffset": 1492,
+  "flags": 160,
+  "normalScale": 0,
+  "laserVertex": 8,
+  "rating": 640,
+  "vertices": [
+   {
+    "x": 0,
+    "y": -48,
+    "z": 48,
+    "flags": 95,
+    "faces": [
+     50,
+     118
+    ]
+   },
+   {
+    "x": 0,
+    "y": 48,
+    "z": 48,
+    "flags": 30,
+    "faces": [
+     16,
+     84
+    ]
+   },
+   {
+    "x": 96,
+    "y": 0,
+    "z": -16,
+    "flags": 63,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -96,
+    "y": 0,
+    "z": -16,
+    "flags": 190,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 48,
+    "z": -32,
+    "flags": 63,
+    "faces": [
+     84,
+     152
+    ]
+   },
+   {
+    "x": 0,
+    "y": -48,
+    "z": -32,
+    "flags": 126,
+    "faces": [
+     118,
+     186
+    ]
+   },
+   {
+    "x": -48,
+    "y": 0,
+    "z": -112,
+    "flags": 191,
+    "faces": [
+     184,
+     204
+    ]
+   },
+   {
+    "x": 48,
+    "y": 0,
+    "z": -112,
+    "flags": 62,
+    "faces": [
+     169,
+     204
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 224,
+    "flags": 31,
+    "faces": [
+     16,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 24,
+    "z": -112,
+    "flags": 63,
+    "faces": [
+     137,
+     204
+    ]
+   },
+   {
+    "x": 0,
+    "y": -24,
+    "z": -112,
+    "flags": 126,
+    "faces": [
+     186,
+     204
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 8,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 8,
+    "b": 1,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 21
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 31,
+    "faces": 122
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 107
+   },
+   {
+    "a": 7,
+    "b": 2,
+    "threshold": 31,
+    "faces": 154
+   },
+   {
+    "a": 6,
+    "b": 3,
+    "threshold": 31,
+    "faces": 139
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 31,
+    "faces": 140
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 10,
+    "b": 7,
+    "threshold": 31,
+    "faces": 172
+   },
+   {
+    "a": 10,
+    "b": 6,
+    "threshold": 31,
+    "faces": 188
+   },
+   {
+    "a": 9,
+    "b": 4,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 10,
+    "b": 5,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 4,
+    "b": 1,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "threshold": 9,
+    "faces": 136
+   },
+   {
+    "a": 10,
+    "b": 3,
+    "threshold": 9,
+    "faces": 187
+   },
+   {
+    "a": 9,
+    "b": 2,
+    "threshold": 9,
+    "faces": 153
+   },
+   {
+    "a": 10,
+    "b": 2,
+    "threshold": 9,
+    "faces": 170
+   }
+  ],
+  "normals": [
+   {
+    "x": -27,
+    "y": 40,
+    "z": 11,
+    "flags": 159
+   },
+   {
+    "x": 27,
+    "y": 40,
+    "z": 11,
+    "flags": 30
+   },
+   {
+    "x": -27,
+    "y": -40,
+    "z": 11,
+    "flags": 222
+   },
+   {
+    "x": 27,
+    "y": -40,
+    "z": 11,
+    "flags": 94
+   },
+   {
+    "x": -19,
+    "y": 38,
+    "z": 0,
+    "flags": 159
+   },
+   {
+    "x": 19,
+    "y": 38,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": -19,
+    "y": -38,
+    "z": 0,
+    "flags": 222
+   },
+   {
+    "x": 19,
+    "y": -38,
+    "z": 0,
+    "flags": 94
+   },
+   {
+    "x": -25,
+    "y": 37,
+    "z": -11,
+    "flags": 191
+   },
+   {
+    "x": 25,
+    "y": 37,
+    "z": -11,
+    "flags": 62
+   },
+   {
+    "x": 25,
+    "y": -37,
+    "z": -11,
+    "flags": 126
+   },
+   {
+    "x": -25,
+    "y": -37,
+    "z": -11,
+    "flags": 254
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -112,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "PythonPirate",
+  "title": "Пиратский Python",
+  "description": "Пиратский Python. Опасен, вооружён ракетами.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 2,
+  "collision": 80,
+  "laserChance": 150,
+  "vertexCount": 11,
+  "edgeCount": 26,
+  "normalCount": 13,
+  "maxSpeed": 20,
+  "maxEnergy": 250,
+  "bounty": 200,
+  "launchMask": 83,
+  "dotDistance": 40,
+  "verticesOffset": 1358,
+  "edgesOffset": 1409,
+  "normalsOffset": 1469,
+  "flags": 140,
+  "normalScale": 0,
+  "laserVertex": 8,
+  "rating": 896,
+  "vertices": [
+   {
+    "x": 0,
+    "y": -48,
+    "z": 48,
+    "flags": 95,
+    "faces": [
+     50,
+     118
+    ]
+   },
+   {
+    "x": 0,
+    "y": 48,
+    "z": 48,
+    "flags": 30,
+    "faces": [
+     16,
+     84
+    ]
+   },
+   {
+    "x": 96,
+    "y": 0,
+    "z": -16,
+    "flags": 63,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -96,
+    "y": 0,
+    "z": -16,
+    "flags": 190,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 48,
+    "z": -32,
+    "flags": 63,
+    "faces": [
+     84,
+     152
+    ]
+   },
+   {
+    "x": 0,
+    "y": -48,
+    "z": -32,
+    "flags": 126,
+    "faces": [
+     118,
+     186
+    ]
+   },
+   {
+    "x": -48,
+    "y": 0,
+    "z": -112,
+    "flags": 191,
+    "faces": [
+     184,
+     204
+    ]
+   },
+   {
+    "x": 48,
+    "y": 0,
+    "z": -112,
+    "flags": 62,
+    "faces": [
+     169,
+     204
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 224,
+    "flags": 31,
+    "faces": [
+     16,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 24,
+    "z": -112,
+    "flags": 63,
+    "faces": [
+     137,
+     204
+    ]
+   },
+   {
+    "x": 0,
+    "y": -24,
+    "z": -112,
+    "flags": 126,
+    "faces": [
+     186,
+     204
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 8,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 8,
+    "b": 1,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 21
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 31,
+    "faces": 122
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 107
+   },
+   {
+    "a": 7,
+    "b": 2,
+    "threshold": 31,
+    "faces": 154
+   },
+   {
+    "a": 6,
+    "b": 3,
+    "threshold": 31,
+    "faces": 139
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 31,
+    "faces": 140
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 10,
+    "b": 7,
+    "threshold": 31,
+    "faces": 172
+   },
+   {
+    "a": 10,
+    "b": 6,
+    "threshold": 31,
+    "faces": 188
+   },
+   {
+    "a": 9,
+    "b": 4,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 10,
+    "b": 5,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 4,
+    "b": 1,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "threshold": 9,
+    "faces": 136
+   },
+   {
+    "a": 10,
+    "b": 3,
+    "threshold": 9,
+    "faces": 187
+   },
+   {
+    "a": 9,
+    "b": 2,
+    "threshold": 9,
+    "faces": 153
+   },
+   {
+    "a": 10,
+    "b": 2,
+    "threshold": 9,
+    "faces": 170
+   }
+  ],
+  "normals": [
+   {
+    "x": -27,
+    "y": 40,
+    "z": 11,
+    "flags": 159
+   },
+   {
+    "x": 27,
+    "y": 40,
+    "z": 11,
+    "flags": 30
+   },
+   {
+    "x": -27,
+    "y": -40,
+    "z": 11,
+    "flags": 222
+   },
+   {
+    "x": 27,
+    "y": -40,
+    "z": 11,
+    "flags": 94
+   },
+   {
+    "x": -19,
+    "y": 38,
+    "z": 0,
+    "flags": 159
+   },
+   {
+    "x": 19,
+    "y": 38,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": -19,
+    "y": -38,
+    "z": 0,
+    "flags": 222
+   },
+   {
+    "x": 19,
+    "y": -38,
+    "z": 0,
+    "flags": 94
+   },
+   {
+    "x": -25,
+    "y": 37,
+    "z": -11,
+    "flags": 191
+   },
+   {
+    "x": 25,
+    "y": 37,
+    "z": -11,
+    "flags": 62
+   },
+   {
+    "x": 25,
+    "y": -37,
+    "z": -11,
+    "flags": 126
+   },
+   {
+    "x": -25,
+    "y": -37,
+    "z": -11,
+    "flags": 254
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -112,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "CobraPirate",
+  "title": "Пиратская Cobra Mk III",
+  "description": "Пиратская Cobra Mk III. Быстра и агрессивна.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 1,
+  "collision": 95,
+  "laserChance": 160,
+  "vertexCount": 28,
+  "edgeCount": 38,
+  "normalCount": 13,
+  "maxSpeed": 28,
+  "maxEnergy": 150,
+  "bounty": 175,
+  "launchMask": 2,
+  "dotDistance": 50,
+  "verticesOffset": 1074,
+  "edgesOffset": 1212,
+  "normalsOffset": 1295,
+  "flags": 140,
+  "normalScale": 1,
+  "laserVertex": 21,
+  "rating": 896,
+  "vertices": [
+   {
+    "x": 32,
+    "y": 0,
+    "z": 76,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -32,
+    "y": 0,
+    "z": 76,
+    "flags": 158,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 26,
+    "z": 24,
+    "flags": 31,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": -120,
+    "y": -3,
+    "z": -8,
+    "flags": 255,
+    "faces": [
+     115,
+     255
+    ]
+   },
+   {
+    "x": 120,
+    "y": -3,
+    "z": -8,
+    "flags": 126,
+    "faces": [
+     132,
+     204
+    ]
+   },
+   {
+    "x": -88,
+    "y": 16,
+    "z": -40,
+    "flags": 191,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 88,
+    "y": 16,
+    "z": -40,
+    "flags": 62,
+    "faces": [
+     255,
+     255
+    ]
+   },
+   {
+    "x": 128,
+    "y": -8,
+    "z": -40,
+    "flags": 127,
+    "faces": [
+     152,
+     204
+    ]
+   },
+   {
+    "x": -128,
+    "y": -8,
+    "z": -40,
+    "flags": 254,
+    "faces": [
+     151,
+     170
+    ]
+   },
+   {
+    "x": 0,
+    "y": 26,
+    "z": -40,
+    "flags": 63,
+    "faces": [
+     101,
+     153
+    ]
+   },
+   {
+    "x": -32,
+    "y": -24,
+    "z": -40,
+    "flags": 255,
+    "faces": [
+     169,
+     187
+    ]
+   },
+   {
+    "x": 32,
+    "y": -24,
+    "z": -40,
+    "flags": 126,
+    "faces": [
+     185,
+     204
+    ]
+   },
+   {
+    "x": -36,
+    "y": 8,
+    "z": -40,
+    "flags": 181,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -8,
+    "y": 12,
+    "z": -40,
+    "flags": 181,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 8,
+    "y": 12,
+    "z": -40,
+    "flags": 52,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 36,
+    "y": 8,
+    "z": -40,
+    "flags": 53,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 36,
+    "y": -12,
+    "z": -40,
+    "flags": 117,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 8,
+    "y": -16,
+    "z": -40,
+    "flags": 117,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -8,
+    "y": -16,
+    "z": -40,
+    "flags": 244,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -36,
+    "y": -12,
+    "z": -40,
+    "flags": 245,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 76,
+    "flags": 7,
+    "faces": [
+     0,
+     11
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 90,
+    "flags": 31,
+    "faces": [
+     0,
+     255
+    ]
+   },
+   {
+    "x": -80,
+    "y": -6,
+    "z": -40,
+    "flags": 233,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -80,
+    "y": 6,
+    "z": -40,
+    "flags": 168,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -88,
+    "y": 0,
+    "z": -40,
+    "flags": 167,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 88,
+    "y": 0,
+    "z": -40,
+    "flags": 38,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 80,
+    "y": 6,
+    "z": -40,
+    "flags": 41,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 80,
+    "y": -6,
+    "z": -40,
+    "flags": 104,
+    "faces": [
+     153,
+     153
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 11
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 76
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 58
+   },
+   {
+    "a": 8,
+    "b": 3,
+    "threshold": 31,
+    "faces": 122
+   },
+   {
+    "a": 7,
+    "b": 4,
+    "threshold": 31,
+    "faces": 140
+   },
+   {
+    "a": 7,
+    "b": 6,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 31,
+    "faces": 105
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 8,
+    "b": 5,
+    "threshold": 31,
+    "faces": 121
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 31,
+    "faces": 21
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 10,
+    "b": 8,
+    "threshold": 31,
+    "faces": 154
+   },
+   {
+    "a": 11,
+    "b": 10,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 10,
+    "b": 1,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 11,
+    "b": 0,
+    "threshold": 31,
+    "faces": 188
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 29,
+    "faces": 19
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 29,
+    "faces": 36
+   },
+   {
+    "a": 9,
+    "b": 2,
+    "threshold": 29,
+    "faces": 86
+   },
+   {
+    "a": 21,
+    "b": 20,
+    "threshold": 7,
+    "faces": 11
+   },
+   {
+    "a": 24,
+    "b": 22,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 24,
+    "b": 23,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 26,
+    "b": 25,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 27,
+    "b": 25,
+    "threshold": 7,
+    "faces": 153
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 15,
+    "b": 14,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 17,
+    "b": 16,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 19,
+    "b": 18,
+    "threshold": 21,
+    "faces": 153
+   },
+   {
+    "a": 14,
+    "b": 17,
+    "threshold": 17,
+    "faces": 153
+   },
+   {
+    "a": 15,
+    "b": 16,
+    "threshold": 19,
+    "faces": 153
+   },
+   {
+    "a": 13,
+    "b": 18,
+    "threshold": 19,
+    "faces": 153
+   },
+   {
+    "a": 12,
+    "b": 19,
+    "threshold": 19,
+    "faces": 153
+   },
+   {
+    "a": 23,
+    "b": 22,
+    "threshold": 9,
+    "faces": 153
+   },
+   {
+    "a": 27,
+    "b": 26,
+    "threshold": 9,
+    "faces": 153
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 62,
+    "z": 31,
+    "flags": 31
+   },
+   {
+    "x": -18,
+    "y": 55,
+    "z": 16,
+    "flags": 159
+   },
+   {
+    "x": 18,
+    "y": 55,
+    "z": 16,
+    "flags": 30
+   },
+   {
+    "x": -16,
+    "y": 52,
+    "z": 14,
+    "flags": 159
+   },
+   {
+    "x": 16,
+    "y": 52,
+    "z": 14,
+    "flags": 30
+   },
+   {
+    "x": -14,
+    "y": 47,
+    "z": 0,
+    "flags": 159
+   },
+   {
+    "x": 14,
+    "y": 47,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": -61,
+    "y": 102,
+    "z": 0,
+    "flags": 159
+   },
+   {
+    "x": 61,
+    "y": 102,
+    "z": 0,
+    "flags": 30
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -80,
+    "flags": 63
+   },
+   {
+    "x": -7,
+    "y": -42,
+    "z": 9,
+    "flags": 223
+   },
+   {
+    "x": 0,
+    "y": -30,
+    "z": 6,
+    "flags": 95
+   },
+   {
+    "x": 7,
+    "y": -42,
+    "z": 9,
+    "flags": 95
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Asp",
+  "title": "Asp Mk II",
+  "description": "Asp Mk II — быстрый и хорошо вооружённый истребитель.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 60,
+  "laserChance": 250,
+  "vertexCount": 19,
+  "edgeCount": 28,
+  "normalCount": 12,
+  "maxSpeed": 40,
+  "maxEnergy": 150,
+  "bounty": 200,
+  "launchMask": 1,
+  "dotDistance": 24,
+  "verticesOffset": 1448,
+  "edgesOffset": 1538,
+  "normalsOffset": 1607,
+  "flags": 140,
+  "normalScale": 1,
+  "laserVertex": 5,
+  "rating": 960,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 9,
+    "z": -45,
+    "flags": 63,
+    "faces": [
+     53,
+     107
+    ]
+   },
+   {
+    "x": 0,
+    "y": -9,
+    "z": -45,
+    "flags": 126,
+    "faces": [
+     18,
+     187
+    ]
+   },
+   {
+    "x": 43,
+    "y": 0,
+    "z": -45,
+    "flags": 63,
+    "faces": [
+     22,
+     187
+    ]
+   },
+   {
+    "x": -43,
+    "y": 0,
+    "z": -45,
+    "flags": 190,
+    "faces": [
+     37,
+     255
+    ]
+   },
+   {
+    "x": -26,
+    "y": -7,
+    "z": 73,
+    "flags": 223,
+    "faces": [
+     4,
+     138
+    ]
+   },
+   {
+    "x": 26,
+    "y": -7,
+    "z": 73,
+    "flags": 94,
+    "faces": [
+     4,
+     255
+    ]
+   },
+   {
+    "x": -69,
+    "y": -3,
+    "z": 0,
+    "flags": 223,
+    "faces": [
+     37,
+     138
+    ]
+   },
+   {
+    "x": 69,
+    "y": -3,
+    "z": 0,
+    "flags": 94,
+    "faces": [
+     22,
+     121
+    ]
+   },
+   {
+    "x": -43,
+    "y": -14,
+    "z": 28,
+    "flags": 223,
+    "faces": [
+     2,
+     136
+    ]
+   },
+   {
+    "x": 43,
+    "y": -14,
+    "z": 28,
+    "flags": 94,
+    "faces": [
+     1,
+     119
+    ]
+   },
+   {
+    "x": 43,
+    "y": 14,
+    "z": 28,
+    "flags": 31,
+    "faces": [
+     52,
+     105
+    ]
+   },
+   {
+    "x": -43,
+    "y": 14,
+    "z": 28,
+    "flags": 158,
+    "faces": [
+     52,
+     90
+    ]
+   },
+   {
+    "x": 0,
+    "y": -18,
+    "z": 0,
+    "flags": 87,
+    "faces": [
+     1,
+     34
+    ]
+   },
+   {
+    "x": -17,
+    "y": 0,
+    "z": -45,
+    "flags": 171,
+    "faces": [
+     187,
+     187
+    ]
+   },
+   {
+    "x": 17,
+    "y": 0,
+    "z": -45,
+    "flags": 40,
+    "faces": [
+     187,
+     187
+    ]
+   },
+   {
+    "x": 0,
+    "y": -4,
+    "z": -45,
+    "flags": 107,
+    "faces": [
+     187,
+     187
+    ]
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "z": -45,
+    "flags": 40,
+    "faces": [
+     187,
+     187
+    ]
+   },
+   {
+    "x": 0,
+    "y": -7,
+    "z": 73,
+    "flags": 75,
+    "faces": [
+     4,
+     4
+    ]
+   },
+   {
+    "x": 0,
+    "y": -7,
+    "z": 83,
+    "flags": 75,
+    "faces": [
+     4,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 10,
+    "b": 0,
+    "threshold": 23,
+    "faces": 54
+   },
+   {
+    "a": 11,
+    "b": 0,
+    "threshold": 23,
+    "faces": 53
+   },
+   {
+    "a": 12,
+    "b": 1,
+    "threshold": 23,
+    "faces": 18
+   },
+   {
+    "a": 12,
+    "b": 8,
+    "threshold": 23,
+    "faces": 2
+   },
+   {
+    "a": 12,
+    "b": 9,
+    "threshold": 23,
+    "faces": 1
+   },
+   {
+    "a": 11,
+    "b": 10,
+    "threshold": 23,
+    "faces": 52
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 107
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 91
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 27
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 43
+   },
+   {
+    "a": 7,
+    "b": 2,
+    "threshold": 31,
+    "faces": 22
+   },
+   {
+    "a": 6,
+    "b": 3,
+    "threshold": 31,
+    "faces": 37
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 8
+   },
+   {
+    "a": 11,
+    "b": 4,
+    "threshold": 31,
+    "faces": 74
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 31,
+    "faces": 7
+   },
+   {
+    "a": 10,
+    "b": 5,
+    "threshold": 31,
+    "faces": 73
+   },
+   {
+    "a": 8,
+    "b": 6,
+    "threshold": 31,
+    "faces": 40
+   },
+   {
+    "a": 11,
+    "b": 6,
+    "threshold": 31,
+    "faces": 90
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 31,
+    "faces": 23
+   },
+   {
+    "a": 10,
+    "b": 7,
+    "threshold": 31,
+    "faces": 105
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "threshold": 17,
+    "faces": 138
+   },
+   {
+    "a": 7,
+    "b": 5,
+    "threshold": 17,
+    "faces": 121
+   },
+   {
+    "a": 18,
+    "b": 17,
+    "threshold": 11,
+    "faces": 4
+   },
+   {
+    "a": 15,
+    "b": 13,
+    "threshold": 11,
+    "faces": 187
+   },
+   {
+    "a": 15,
+    "b": 14,
+    "threshold": 9,
+    "faces": 187
+   },
+   {
+    "a": 14,
+    "b": 16,
+    "threshold": 8,
+    "faces": 187
+   },
+   {
+    "a": 13,
+    "b": 16,
+    "threshold": 9,
+    "faces": 187
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": -35,
+    "z": 5,
+    "flags": 95
+   },
+   {
+    "x": 8,
+    "y": -38,
+    "z": -7,
+    "flags": 127
+   },
+   {
+    "x": -8,
+    "y": -38,
+    "z": -7,
+    "flags": 254
+   },
+   {
+    "x": 0,
+    "y": 24,
+    "z": -1,
+    "flags": 55
+   },
+   {
+    "x": 0,
+    "y": 43,
+    "z": 19,
+    "flags": 31
+   },
+   {
+    "x": -6,
+    "y": 28,
+    "z": -2,
+    "flags": 191
+   },
+   {
+    "x": 6,
+    "y": 28,
+    "z": -2,
+    "flags": 62
+   },
+   {
+    "x": 59,
+    "y": -64,
+    "z": 31,
+    "flags": 95
+   },
+   {
+    "x": -59,
+    "y": -64,
+    "z": 31,
+    "flags": 222
+   },
+   {
+    "x": 80,
+    "y": 46,
+    "z": 50,
+    "flags": 31
+   },
+   {
+    "x": -80,
+    "y": 46,
+    "z": 50,
+    "flags": 158
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -90,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "name": "FerDeLance",
+  "title": "Fer-de-Lance",
+  "description": "Fer-de-Lance — тяжёлый боевой корабль с мощными щитами.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 40,
+  "laserChance": 255,
+  "vertexCount": 19,
+  "edgeCount": 27,
+  "normalCount": 10,
+  "maxSpeed": 30,
+  "maxEnergy": 160,
+  "bounty": 0,
+  "launchMask": 2,
+  "dotDistance": 30,
+  "verticesOffset": 1620,
+  "edgesOffset": 1707,
+  "normalsOffset": 1778,
+  "flags": 130,
+  "normalScale": 1,
+  "laserVertex": 0,
+  "rating": 896,
+  "vertices": [
+   {
+    "x": 0,
+    "y": -14,
+    "z": 108,
+    "flags": 95,
+    "faces": [
+     1,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 18,
+    "z": -20,
+    "flags": 47,
+    "faces": [
+     7,
+     96
+    ]
+   },
+   {
+    "x": -40,
+    "y": -14,
+    "z": -4,
+    "flags": 255,
+    "faces": [
+     21,
+     153
+    ]
+   },
+   {
+    "x": 40,
+    "y": 14,
+    "z": -4,
+    "flags": 58,
+    "faces": [
+     4,
+     255
+    ]
+   },
+   {
+    "x": 40,
+    "y": -14,
+    "z": -4,
+    "flags": 126,
+    "faces": [
+     66,
+     153
+    ]
+   },
+   {
+    "x": -40,
+    "y": 14,
+    "z": -4,
+    "flags": 186,
+    "faces": [
+     1,
+     87
+    ]
+   },
+   {
+    "x": -12,
+    "y": 2,
+    "z": -52,
+    "flags": 187,
+    "faces": [
+     83,
+     118
+    ]
+   },
+   {
+    "x": 12,
+    "y": 2,
+    "z": -52,
+    "flags": 58,
+    "faces": [
+     52,
+     120
+    ]
+   },
+   {
+    "x": 12,
+    "y": -14,
+    "z": -52,
+    "flags": 127,
+    "faces": [
+     52,
+     153
+    ]
+   },
+   {
+    "x": -12,
+    "y": -14,
+    "z": -52,
+    "flags": 254,
+    "faces": [
+     83,
+     153
+    ]
+   },
+   {
+    "x": -3,
+    "y": -11,
+    "z": 97,
+    "flags": 203,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 3,
+    "y": -11,
+    "z": 97,
+    "flags": 74,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 0,
+    "y": -14,
+    "z": -20,
+    "flags": 107,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -26,
+    "y": 8,
+    "z": 18,
+    "flags": 137,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 26,
+    "y": 8,
+    "z": 18,
+    "flags": 8,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 16,
+    "y": 14,
+    "z": -4,
+    "flags": 43,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": -16,
+    "y": 14,
+    "z": -4,
+    "flags": 170,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": -14,
+    "y": -14,
+    "z": 44,
+    "flags": 203,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": 14,
+    "y": -14,
+    "z": 44,
+    "flags": 74,
+    "faces": [
+     153,
+     153
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 25
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 41
+   },
+   {
+    "a": 9,
+    "b": 2,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 73
+   },
+   {
+    "a": 9,
+    "b": 8,
+    "threshold": 31,
+    "faces": 57
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 15,
+    "faces": 7
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 15,
+    "faces": 8
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 27,
+    "faces": 2
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 27,
+    "faces": 1
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 27,
+    "faces": 72
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 27,
+    "faces": 87
+   },
+   {
+    "a": 7,
+    "b": 6,
+    "threshold": 27,
+    "faces": 54
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 13,
+    "faces": 21
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 13,
+    "faces": 36
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 13,
+    "faces": 53
+   },
+   {
+    "a": 8,
+    "b": 7,
+    "threshold": 13,
+    "faces": 52
+   },
+   {
+    "a": 18,
+    "b": 17,
+    "threshold": 11,
+    "faces": 153
+   },
+   {
+    "a": 12,
+    "b": 17,
+    "threshold": 11,
+    "faces": 153
+   },
+   {
+    "a": 12,
+    "b": 18,
+    "threshold": 11,
+    "faces": 153
+   },
+   {
+    "a": 6,
+    "b": 1,
+    "threshold": 11,
+    "faces": 103
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "threshold": 11,
+    "faces": 104
+   },
+   {
+    "a": 15,
+    "b": 11,
+    "threshold": 11,
+    "faces": 0
+   },
+   {
+    "a": 10,
+    "b": 16,
+    "threshold": 11,
+    "faces": 0
+   },
+   {
+    "a": 13,
+    "b": 16,
+    "threshold": 9,
+    "faces": 0
+   },
+   {
+    "a": 13,
+    "b": 10,
+    "threshold": 9,
+    "faces": 0
+   },
+   {
+    "a": 14,
+    "b": 11,
+    "threshold": 9,
+    "faces": 0
+   },
+   {
+    "a": 15,
+    "b": 14,
+    "threshold": 9,
+    "faces": 0
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 24,
+    "z": 6,
+    "flags": 27
+   },
+   {
+    "x": -68,
+    "y": 0,
+    "z": 24,
+    "flags": 159
+   },
+   {
+    "x": 68,
+    "y": 0,
+    "z": 24,
+    "flags": 30
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -104,
+    "flags": 63
+   },
+   {
+    "x": 63,
+    "y": 0,
+    "z": -37,
+    "flags": 63
+   },
+   {
+    "x": -63,
+    "y": 0,
+    "z": -37,
+    "flags": 190
+   },
+   {
+    "x": 0,
+    "y": 45,
+    "z": -22,
+    "flags": 59
+   },
+   {
+    "x": -12,
+    "y": 46,
+    "z": -19,
+    "flags": 187
+   },
+   {
+    "x": 12,
+    "y": 46,
+    "z": -19,
+    "flags": 62
+   },
+   {
+    "x": 0,
+    "y": -28,
+    "z": 0,
+    "flags": 95
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Thargoid",
+  "title": "Thargoid",
+  "description": "Корабль Thargoid. Неизвестная форма жизни, враждебная всем.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 99,
+  "laserChance": 255,
+  "vertexCount": 20,
+  "edgeCount": 26,
+  "normalCount": 10,
+  "maxSpeed": 39,
+  "maxEnergy": 240,
+  "bounty": 500,
+  "launchMask": 55,
+  "dotDistance": 55,
+  "verticesOffset": 1786,
+  "edgesOffset": 1867,
+  "normalsOffset": 1927,
+  "flags": 12,
+  "normalScale": 2,
+  "laserVertex": 15,
+  "rating": 2192,
+  "vertices": [
+   {
+    "x": 32,
+    "y": -48,
+    "z": 48,
+    "flags": 95,
+    "faces": [
+     64,
+     136
+    ]
+   },
+   {
+    "x": 32,
+    "y": 48,
+    "z": -48,
+    "flags": 62,
+    "faces": [
+     69,
+     51
+    ]
+   },
+   {
+    "x": 32,
+    "y": -48,
+    "z": -48,
+    "flags": 126,
+    "faces": [
+     97,
+     68
+    ]
+   },
+   {
+    "x": 32,
+    "y": 48,
+    "z": 48,
+    "flags": 30,
+    "faces": [
+     36,
+     255
+    ]
+   },
+   {
+    "x": 32,
+    "y": -68,
+    "z": 0,
+    "flags": 95,
+    "faces": [
+     16,
+     68
+    ]
+   },
+   {
+    "x": 32,
+    "y": 68,
+    "z": 0,
+    "flags": 30,
+    "faces": [
+     52,
+     34
+    ]
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": -68,
+    "flags": 63,
+    "faces": [
+     86,
+     68
+    ]
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": 68,
+    "flags": 30,
+    "faces": [
+     116,
+     136
+    ]
+   },
+   {
+    "x": -24,
+    "y": -116,
+    "z": 116,
+    "flags": 223,
+    "faces": [
+     128,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": 116,
+    "z": -116,
+    "flags": 190,
+    "faces": [
+     53,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": -116,
+    "z": -116,
+    "flags": 254,
+    "faces": [
+     97,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": 116,
+    "z": 116,
+    "flags": 158,
+    "faces": [
+     114,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": -164,
+    "z": 0,
+    "flags": 223,
+    "faces": [
+     16,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": 164,
+    "z": 0,
+    "flags": 158,
+    "faces": [
+     35,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": -164,
+    "flags": 191,
+    "faces": [
+     86,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": 164,
+    "flags": 158,
+    "faces": [
+     135,
+     255
+    ]
+   },
+   {
+    "x": -24,
+    "y": 64,
+    "z": 80,
+    "flags": 157,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": 64,
+    "z": -80,
+    "flags": 188,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": -64,
+    "z": -80,
+    "flags": 252,
+    "faces": [
+     153,
+     153
+    ]
+   },
+   {
+    "x": -24,
+    "y": -64,
+    "z": 80,
+    "flags": 220,
+    "faces": [
+     153,
+     153
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 7,
+    "b": 0,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 8,
+    "b": 0,
+    "threshold": 31,
+    "faces": 8
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 52
+   },
+   {
+    "a": 6,
+    "b": 1,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 9,
+    "b": 1,
+    "threshold": 31,
+    "faces": 53
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 70
+   },
+   {
+    "a": 10,
+    "b": 2,
+    "threshold": 31,
+    "faces": 22
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 36
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 31,
+    "faces": 71
+   },
+   {
+    "a": 11,
+    "b": 3,
+    "threshold": 31,
+    "faces": 39
+   },
+   {
+    "a": 12,
+    "b": 4,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 13,
+    "b": 5,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 14,
+    "b": 6,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 15,
+    "b": 7,
+    "threshold": 31,
+    "faces": 120
+   },
+   {
+    "a": 12,
+    "b": 8,
+    "threshold": 31,
+    "faces": 9
+   },
+   {
+    "a": 15,
+    "b": 8,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 13,
+    "b": 9,
+    "threshold": 31,
+    "faces": 57
+   },
+   {
+    "a": 14,
+    "b": 9,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 12,
+    "b": 10,
+    "threshold": 31,
+    "faces": 25
+   },
+   {
+    "a": 14,
+    "b": 10,
+    "threshold": 31,
+    "faces": 105
+   },
+   {
+    "a": 13,
+    "b": 11,
+    "threshold": 31,
+    "faces": 41
+   },
+   {
+    "a": 15,
+    "b": 11,
+    "threshold": 31,
+    "faces": 121
+   },
+   {
+    "a": 17,
+    "b": 16,
+    "threshold": 29,
+    "faces": 153
+   },
+   {
+    "a": 19,
+    "b": 18,
+    "threshold": 29,
+    "faces": 153
+   }
+  ],
+  "normals": [
+   {
+    "x": 103,
+    "y": -60,
+    "z": 25,
+    "flags": 95
+   },
+   {
+    "x": 103,
+    "y": -60,
+    "z": -25,
+    "flags": 126
+   },
+   {
+    "x": 103,
+    "y": 60,
+    "z": 25,
+    "flags": 30
+   },
+   {
+    "x": 103,
+    "y": 60,
+    "z": -25,
+    "flags": 62
+   },
+   {
+    "x": 64,
+    "y": 0,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": 103,
+    "y": 25,
+    "z": -60,
+    "flags": 63
+   },
+   {
+    "x": 103,
+    "y": -25,
+    "z": -60,
+    "flags": 126
+   },
+   {
+    "x": 103,
+    "y": 25,
+    "z": 60,
+    "flags": 30
+   },
+   {
+    "x": 103,
+    "y": -25,
+    "z": 60,
+    "flags": 94
+   },
+   {
+    "x": -48,
+    "y": 0,
+    "z": 0,
+    "flags": 159
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Sidewinder",
+  "title": "Sidewinder",
+  "description": "Sidewinder — лёгкий истребитель, частый пират.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 65,
+  "laserChance": 130,
+  "vertexCount": 10,
+  "edgeCount": 15,
+  "normalCount": 7,
+  "maxSpeed": 37,
+  "maxEnergy": 70,
+  "bounty": 50,
+  "launchMask": 1,
+  "dotDistance": 22,
+  "verticesOffset": 1926,
+  "edgesOffset": 1968,
+  "normalsOffset": 2005,
+  "flags": 12,
+  "normalScale": 2,
+  "laserVertex": 0,
+  "rating": 256,
+  "vertices": [
+   {
+    "x": -32,
+    "y": 0,
+    "z": 36,
+    "flags": 159,
+    "faces": [
+     22,
+     255
+    ]
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": 36,
+    "flags": 30,
+    "faces": [
+     38,
+     53
+    ]
+   },
+   {
+    "x": 64,
+    "y": 0,
+    "z": -28,
+    "flags": 63,
+    "faces": [
+     2,
+     51
+    ]
+   },
+   {
+    "x": -64,
+    "y": 0,
+    "z": -28,
+    "flags": 190,
+    "faces": [
+     1,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "z": -28,
+    "flags": 63,
+    "faces": [
+     22,
+     2
+    ]
+   },
+   {
+    "x": 0,
+    "y": -16,
+    "z": -28,
+    "flags": 126,
+    "faces": [
+     64,
+     53
+    ]
+   },
+   {
+    "x": -12,
+    "y": 6,
+    "z": -28,
+    "flags": 175,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 12,
+    "y": 6,
+    "z": -28,
+    "flags": 46,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 12,
+    "y": -6,
+    "z": -28,
+    "flags": 108,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": -12,
+    "y": -6,
+    "z": -28,
+    "flags": 236,
+    "faces": [
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 22
+   },
+   {
+    "a": 5,
+    "b": 0,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 4,
+    "b": 1,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 53
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 7,
+    "b": 6,
+    "threshold": 15,
+    "faces": 0
+   },
+   {
+    "a": 9,
+    "b": 6,
+    "threshold": 11,
+    "faces": 0
+   },
+   {
+    "a": 8,
+    "b": 7,
+    "threshold": 11,
+    "faces": 0
+   },
+   {
+    "a": 9,
+    "b": 8,
+    "threshold": 11,
+    "faces": 0
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": -112,
+    "flags": 63
+   },
+   {
+    "x": -12,
+    "y": 47,
+    "z": 6,
+    "flags": 159
+   },
+   {
+    "x": 12,
+    "y": 47,
+    "z": 6,
+    "flags": 30
+   },
+   {
+    "x": 12,
+    "y": -47,
+    "z": 6,
+    "flags": 94
+   },
+   {
+    "x": -12,
+    "y": -47,
+    "z": 6,
+    "flags": 222
+   },
+   {
+    "x": 0,
+    "y": -32,
+    "z": 8,
+    "flags": 95
+   },
+   {
+    "x": 0,
+    "y": 32,
+    "z": 8,
+    "flags": 30
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Adder",
+  "title": "Adder",
+  "description": "Adder — небольшой многоцелевой корабль.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 50,
+  "laserChance": 100,
+  "vertexCount": 18,
+  "edgeCount": 29,
+  "normalCount": 13,
+  "maxSpeed": 24,
+  "maxEnergy": 85,
+  "bounty": 40,
+  "launchMask": 1,
+  "dotDistance": 20,
+  "verticesOffset": 1998,
+  "edgesOffset": 2073,
+  "normalsOffset": 2140,
+  "flags": 140,
+  "normalScale": 2,
+  "laserVertex": 0,
+  "rating": 320,
+  "vertices": [
+   {
+    "x": -18,
+    "y": 0,
+    "z": 40,
+    "flags": 159,
+    "faces": [
+     1,
+     255
+    ]
+   },
+   {
+    "x": 18,
+    "y": 0,
+    "z": 40,
+    "flags": 30,
+    "faces": [
+     1,
+     35
+    ]
+   },
+   {
+    "x": 30,
+    "y": 0,
+    "z": -24,
+    "flags": 63,
+    "faces": [
+     35,
+     103
+    ]
+   },
+   {
+    "x": -30,
+    "y": 0,
+    "z": -24,
+    "flags": 190,
+    "faces": [
+     137,
+     255
+    ]
+   },
+   {
+    "x": 30,
+    "y": 0,
+    "z": -40,
+    "flags": 63,
+    "faces": [
+     103,
+     204
+    ]
+   },
+   {
+    "x": -30,
+    "y": 0,
+    "z": -40,
+    "flags": 190,
+    "faces": [
+     200,
+     153
+    ]
+   },
+   {
+    "x": 18,
+    "y": -7,
+    "z": -40,
+    "flags": 127,
+    "faces": [
+     124,
+     203
+    ]
+   },
+   {
+    "x": -18,
+    "y": -7,
+    "z": -40,
+    "flags": 254,
+    "faces": [
+     204,
+     155
+    ]
+   },
+   {
+    "x": -18,
+    "y": 7,
+    "z": -40,
+    "flags": 190,
+    "faces": [
+     204,
+     138
+    ]
+   },
+   {
+    "x": 18,
+    "y": 7,
+    "z": -40,
+    "flags": 62,
+    "faces": [
+     108,
+     202
+    ]
+   },
+   {
+    "x": -18,
+    "y": 7,
+    "z": 13,
+    "flags": 159,
+    "faces": [
+     8,
+     74
+    ]
+   },
+   {
+    "x": 18,
+    "y": 7,
+    "z": 13,
+    "flags": 30,
+    "faces": [
+     2,
+     106
+    ]
+   },
+   {
+    "x": -18,
+    "y": -7,
+    "z": 13,
+    "flags": 222,
+    "faces": [
+     25,
+     91
+    ]
+   },
+   {
+    "x": 18,
+    "y": -7,
+    "z": 13,
+    "flags": 94,
+    "faces": [
+     19,
+     123
+    ]
+   },
+   {
+    "x": -11,
+    "y": 3,
+    "z": 29,
+    "flags": 135,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 11,
+    "y": 3,
+    "z": 29,
+    "flags": 6,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 11,
+    "y": 4,
+    "z": 24,
+    "flags": 5,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": -11,
+    "y": 4,
+    "z": 24,
+    "flags": 132,
+    "faces": [
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 10,
+    "b": 0,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 12,
+    "b": 0,
+    "threshold": 31,
+    "faces": 21
+   },
+   {
+    "a": 11,
+    "b": 1,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 13,
+    "b": 1,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 11,
+    "b": 2,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 13,
+    "b": 2,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 10,
+    "b": 3,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 12,
+    "b": 3,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "threshold": 31,
+    "faces": 124
+   },
+   {
+    "a": 9,
+    "b": 4,
+    "threshold": 31,
+    "faces": 108
+   },
+   {
+    "a": 7,
+    "b": 5,
+    "threshold": 31,
+    "faces": 156
+   },
+   {
+    "a": 8,
+    "b": 5,
+    "threshold": 31,
+    "faces": 140
+   },
+   {
+    "a": 7,
+    "b": 6,
+    "threshold": 31,
+    "faces": 188
+   },
+   {
+    "a": 13,
+    "b": 6,
+    "threshold": 31,
+    "faces": 123
+   },
+   {
+    "a": 12,
+    "b": 7,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 9,
+    "b": 8,
+    "threshold": 31,
+    "faces": 172
+   },
+   {
+    "a": 10,
+    "b": 8,
+    "threshold": 31,
+    "faces": 138
+   },
+   {
+    "a": 11,
+    "b": 9,
+    "threshold": 31,
+    "faces": 106
+   },
+   {
+    "a": 11,
+    "b": 10,
+    "threshold": 31,
+    "faces": 10
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 31,
+    "faces": 27
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 7,
+    "faces": 69
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 7,
+    "faces": 35
+   },
+   {
+    "a": 15,
+    "b": 14,
+    "threshold": 7,
+    "faces": 0
+   },
+   {
+    "a": 15,
+    "b": 16,
+    "threshold": 3,
+    "faces": 0
+   },
+   {
+    "a": 14,
+    "b": 17,
+    "threshold": 3,
+    "faces": 0
+   },
+   {
+    "a": 17,
+    "b": 16,
+    "threshold": 5,
+    "faces": 0
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 39,
+    "z": 10,
+    "flags": 31
+   },
+   {
+    "x": 0,
+    "y": -39,
+    "z": 10,
+    "flags": 94
+   },
+   {
+    "x": 69,
+    "y": 50,
+    "z": 13,
+    "flags": 31
+   },
+   {
+    "x": 69,
+    "y": -50,
+    "z": 13,
+    "flags": 94
+   },
+   {
+    "x": -69,
+    "y": 50,
+    "z": 13,
+    "flags": 158
+   },
+   {
+    "x": -69,
+    "y": -50,
+    "z": 13,
+    "flags": 222
+   },
+   {
+    "x": 30,
+    "y": 52,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": 30,
+    "y": -52,
+    "z": 0,
+    "flags": 94
+   },
+   {
+    "x": -30,
+    "y": 52,
+    "z": 0,
+    "flags": 158
+   },
+   {
+    "x": -30,
+    "y": -52,
+    "z": 0,
+    "flags": 222
+   },
+   {
+    "x": 0,
+    "y": 28,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": 0,
+    "y": -28,
+    "z": 0,
+    "flags": 94
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -160,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Tharglet",
+  "title": "Tharglet",
+  "description": "Малый корабль Tharglet.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 240,
+  "collision": 40,
+  "laserChance": 120,
+  "vertexCount": 10,
+  "edgeCount": 15,
+  "normalCount": 7,
+  "maxSpeed": 30,
+  "maxEnergy": 20,
+  "bounty": 50,
+  "launchMask": 1,
+  "dotDistance": 20,
+  "verticesOffset": 2145,
+  "edgesOffset": 562,
+  "normalsOffset": 2193,
+  "flags": 4,
+  "normalScale": 2,
+  "laserVertex": 5,
+  "rating": 100,
+  "vertices": [
+   {
+    "x": -9,
+    "y": -24,
+    "z": -32,
+    "flags": 255,
+    "faces": [
+     19,
+     34
+    ]
+   },
+   {
+    "x": -9,
+    "y": 24,
+    "z": -32,
+    "flags": 190,
+    "faces": [
+     18,
+     68
+    ]
+   },
+   {
+    "x": 9,
+    "y": -6,
+    "z": -26,
+    "flags": 127,
+    "faces": [
+     50,
+     0
+    ]
+   },
+   {
+    "x": 9,
+    "y": 6,
+    "z": -26,
+    "flags": 62,
+    "faces": [
+     36,
+     255
+    ]
+   },
+   {
+    "x": 9,
+    "y": 0,
+    "z": -8,
+    "flags": 63,
+    "faces": [
+     101,
+     0
+    ]
+   },
+   {
+    "x": -9,
+    "y": 0,
+    "z": 40,
+    "flags": 159,
+    "faces": [
+     22,
+     255
+    ]
+   },
+   {
+    "x": -9,
+    "y": -38,
+    "z": 12,
+    "flags": 223,
+    "faces": [
+     22,
+     51
+    ]
+   },
+   {
+    "x": -9,
+    "y": 38,
+    "z": 12,
+    "flags": 158,
+    "faces": [
+     20,
+     85
+    ]
+   },
+   {
+    "x": 9,
+    "y": -10,
+    "z": -15,
+    "flags": 127,
+    "faces": [
+     99,
+     0
+    ]
+   },
+   {
+    "x": 9,
+    "y": 10,
+    "z": -15,
+    "flags": 62,
+    "faces": [
+     69,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 6
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 9,
+    "b": 4,
+    "threshold": 31,
+    "faces": 5
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 8,
+    "b": 6,
+    "threshold": 31,
+    "faces": 54
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 36
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 31,
+    "faces": 69
+   },
+   {
+    "a": 6,
+    "b": 5,
+    "threshold": 31,
+    "faces": 22
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 31,
+    "faces": 19
+   },
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 18
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 7,
+    "b": 5,
+    "threshold": 31,
+    "faces": 21
+   }
+  ],
+  "normals": [
+   {
+    "x": 36,
+    "y": 0,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": -36,
+    "y": 0,
+    "z": 0,
+    "flags": 158
+   },
+   {
+    "x": 36,
+    "y": 0,
+    "z": -104,
+    "flags": 63
+   },
+   {
+    "x": 46,
+    "y": -42,
+    "z": -14,
+    "flags": 127
+   },
+   {
+    "x": 46,
+    "y": 42,
+    "z": -14,
+    "flags": 62
+   },
+   {
+    "x": 20,
+    "y": 5,
+    "z": 7,
+    "flags": 31
+   },
+   {
+    "x": 20,
+    "y": -5,
+    "z": 7,
+    "flags": 94
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Thargoid6",
+  "title": "Thargoid (шестигранный)",
+  "description": "Шестигранный Thargoid.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 99,
+  "laserChance": 255,
+  "vertexCount": 14,
+  "edgeCount": 19,
+  "normalCount": 8,
+  "maxSpeed": 47,
+  "maxEnergy": 240,
+  "bounty": 600,
+  "launchMask": 54,
+  "dotDistance": 55,
+  "verticesOffset": 2189,
+  "edgesOffset": 2266,
+  "normalsOffset": 2246,
+  "flags": 12,
+  "normalScale": 2,
+  "laserVertex": 6,
+  "rating": 2448,
+  "vertices": [
+   {
+    "x": 32,
+    "y": 0,
+    "z": 80,
+    "flags": 31,
+    "faces": [
+     36,
+     102
+    ]
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": -80,
+    "flags": 62,
+    "faces": [
+     53,
+     102
+    ]
+   },
+   {
+    "x": 32,
+    "y": 69,
+    "z": 40,
+    "flags": 31,
+    "faces": [
+     2,
+     102
+    ]
+   },
+   {
+    "x": 32,
+    "y": 69,
+    "z": -40,
+    "flags": 62,
+    "faces": [
+     3,
+     255
+    ]
+   },
+   {
+    "x": 32,
+    "y": -69,
+    "z": 40,
+    "flags": 94,
+    "faces": [
+     20,
+     102
+    ]
+   },
+   {
+    "x": 32,
+    "y": -69,
+    "z": -40,
+    "flags": 126,
+    "faces": [
+     21,
+     102
+    ]
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": 160,
+    "flags": 159,
+    "faces": [
+     36,
+     255
+    ]
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": -160,
+    "flags": 190,
+    "faces": [
+     53,
+     119
+    ]
+   },
+   {
+    "x": -24,
+    "y": 139,
+    "z": 80,
+    "flags": 159,
+    "faces": [
+     2,
+     119
+    ]
+   },
+   {
+    "x": -24,
+    "y": 139,
+    "z": -80,
+    "flags": 190,
+    "faces": [
+     3,
+     119
+    ]
+   },
+   {
+    "x": -24,
+    "y": -139,
+    "z": 80,
+    "flags": 222,
+    "faces": [
+     20,
+     119
+    ]
+   },
+   {
+    "x": -24,
+    "y": -139,
+    "z": -80,
+    "flags": 254,
+    "faces": [
+     21,
+     119
+    ]
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": 64,
+    "flags": 157,
+    "faces": [
+     119,
+     119
+    ]
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": -64,
+    "flags": 188,
+    "faces": [
+     119,
+     119
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 38
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 70
+   },
+   {
+    "a": 6,
+    "b": 0,
+    "threshold": 31,
+    "faces": 36
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 54
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "threshold": 31,
+    "faces": 53
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 6
+   },
+   {
+    "a": 8,
+    "b": 2,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "threshold": 31,
+    "faces": 22
+   },
+   {
+    "a": 10,
+    "b": 4,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 11,
+    "b": 5,
+    "threshold": 31,
+    "faces": 21
+   },
+   {
+    "a": 8,
+    "b": 6,
+    "threshold": 31,
+    "faces": 39
+   },
+   {
+    "a": 10,
+    "b": 6,
+    "threshold": 31,
+    "faces": 71
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 31,
+    "faces": 87
+   },
+   {
+    "a": 9,
+    "b": 8,
+    "threshold": 31,
+    "faces": 7
+   },
+   {
+    "a": 11,
+    "b": 10,
+    "threshold": 31,
+    "faces": 23
+   },
+   {
+    "a": 13,
+    "b": 12,
+    "threshold": 29,
+    "faces": 119
+   }
+  ],
+  "normals": [
+   {
+    "x": 75,
+    "y": 43,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": 75,
+    "y": -43,
+    "z": 0,
+    "flags": 94
+   },
+   {
+    "x": 75,
+    "y": 22,
+    "z": 37,
+    "flags": 31
+   },
+   {
+    "x": 75,
+    "y": 22,
+    "z": -37,
+    "flags": 62
+   },
+   {
+    "x": 75,
+    "y": -22,
+    "z": 37,
+    "flags": 94
+   },
+   {
+    "x": 75,
+    "y": -22,
+    "z": -37,
+    "flags": 126
+   },
+   {
+    "x": 32,
+    "y": 0,
+    "z": 0,
+    "flags": 31
+   },
+   {
+    "x": -32,
+    "y": 0,
+    "z": 0,
+    "flags": 158
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Fighter1",
+  "title": "Истребитель 1",
+  "description": "Дополнительный истребитель с рисунком молнии.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 0,
+  "collision": 40,
+  "laserChance": 254,
+  "vertexCount": 29,
+  "edgeCount": 31,
+  "normalCount": 9,
+  "maxSpeed": 39,
+  "maxEnergy": 144,
+  "bounty": 250,
+  "launchMask": 2,
+  "dotDistance": 23,
+  "verticesOffset": 2288,
+  "edgesOffset": 2435,
+  "normalsOffset": 2411,
+  "flags": 140,
+  "normalScale": 1,
+  "laserVertex": 0,
+  "rating": 1152,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 80,
+    "flags": 31,
+    "faces": [
+     1,
+     255
+    ]
+   },
+   {
+    "x": 20,
+    "y": 7,
+    "z": 20,
+    "flags": 31,
+    "faces": [
+     2,
+     119
+    ]
+   },
+   {
+    "x": -20,
+    "y": 7,
+    "z": 20,
+    "flags": 158,
+    "faces": [
+     19,
+     119
+    ]
+   },
+   {
+    "x": 20,
+    "y": -7,
+    "z": 20,
+    "flags": 94,
+    "faces": [
+     2,
+     255
+    ]
+   },
+   {
+    "x": -20,
+    "y": -7,
+    "z": 20,
+    "flags": 222,
+    "faces": [
+     19,
+     136
+    ]
+   },
+   {
+    "x": 40,
+    "y": 12,
+    "z": -20,
+    "flags": 63,
+    "faces": [
+     36,
+     119
+    ]
+   },
+   {
+    "x": -40,
+    "y": 12,
+    "z": -20,
+    "flags": 190,
+    "faces": [
+     53,
+     119
+    ]
+   },
+   {
+    "x": 40,
+    "y": -12,
+    "z": -20,
+    "flags": 126,
+    "faces": [
+     36,
+     136
+    ]
+   },
+   {
+    "x": -40,
+    "y": -12,
+    "z": -20,
+    "flags": 254,
+    "faces": [
+     53,
+     136
+    ]
+   },
+   {
+    "x": 60,
+    "y": 15,
+    "z": -40,
+    "flags": 63,
+    "faces": [
+     70,
+     119
+    ]
+   },
+   {
+    "x": -60,
+    "y": 15,
+    "z": -40,
+    "flags": 190,
+    "faces": [
+     86,
+     119
+    ]
+   },
+   {
+    "x": 60,
+    "y": -15,
+    "z": -40,
+    "flags": 126,
+    "faces": [
+     70,
+     136
+    ]
+   },
+   {
+    "x": -60,
+    "y": -15,
+    "z": -40,
+    "flags": 254,
+    "faces": [
+     86,
+     136
+    ]
+   },
+   {
+    "x": 30,
+    "y": 10,
+    "z": -35,
+    "flags": 63,
+    "faces": [
+     102,
+     119
+    ]
+   },
+   {
+    "x": -30,
+    "y": 10,
+    "z": -35,
+    "flags": 190,
+    "faces": [
+     102,
+     119
+    ]
+   },
+   {
+    "x": 30,
+    "y": -10,
+    "z": -35,
+    "flags": 126,
+    "faces": [
+     102,
+     136
+    ]
+   },
+   {
+    "x": -30,
+    "y": -10,
+    "z": -35,
+    "flags": 254,
+    "faces": [
+     102,
+     136
+    ]
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "z": -32,
+    "flags": 63,
+    "faces": [
+     102,
+     119
+    ]
+   },
+   {
+    "x": 0,
+    "y": -8,
+    "z": -32,
+    "flags": 126,
+    "faces": [
+     102,
+     136
+    ]
+   },
+   {
+    "x": -30,
+    "y": 0,
+    "z": -35,
+    "flags": 189,
+    "faces": [
+     102,
+     102
+    ]
+   },
+   {
+    "x": 30,
+    "y": 0,
+    "z": -35,
+    "flags": 60,
+    "faces": [
+     102,
+     102
+    ]
+   },
+   {
+    "x": -50,
+    "y": 8,
+    "z": -37,
+    "flags": 189,
+    "faces": [
+     102,
+     102
+    ]
+   },
+   {
+    "x": 50,
+    "y": 8,
+    "z": -37,
+    "flags": 60,
+    "faces": [
+     102,
+     102
+    ]
+   },
+   {
+    "x": -50,
+    "y": -8,
+    "z": -37,
+    "flags": 252,
+    "faces": [
+     102,
+     102
+    ]
+   },
+   {
+    "x": 50,
+    "y": -8,
+    "z": -37,
+    "flags": 124,
+    "faces": [
+     102,
+     102
+    ]
+   },
+   {
+    "x": 0,
+    "y": -8,
+    "z": 20,
+    "flags": 93,
+    "faces": [
+     40,
+     56
+    ]
+   },
+   {
+    "x": 5,
+    "y": -10,
+    "z": 0,
+    "flags": 93,
+    "faces": [
+     40,
+     56
+    ]
+   },
+   {
+    "x": -5,
+    "y": -9,
+    "z": 10,
+    "flags": 221,
+    "faces": [
+     40,
+     56
+    ]
+   },
+   {
+    "x": 0,
+    "y": -11,
+    "z": -15,
+    "flags": 125,
+    "faces": [
+     40,
+     56
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 7
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 23
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 8
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 24
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 39
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 55
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 31,
+    "faces": 40
+   },
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 56
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 31,
+    "faces": 71
+   },
+   {
+    "a": 10,
+    "b": 6,
+    "threshold": 31,
+    "faces": 87
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 31,
+    "faces": 72
+   },
+   {
+    "a": 12,
+    "b": 8,
+    "threshold": 31,
+    "faces": 88
+   },
+   {
+    "a": 11,
+    "b": 9,
+    "threshold": 31,
+    "faces": 70
+   },
+   {
+    "a": 13,
+    "b": 9,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 12,
+    "b": 10,
+    "threshold": 31,
+    "faces": 86
+   },
+   {
+    "a": 14,
+    "b": 10,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 15,
+    "b": 11,
+    "threshold": 31,
+    "faces": 104
+   },
+   {
+    "a": 13,
+    "b": 17,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 14,
+    "b": 17,
+    "threshold": 31,
+    "faces": 103
+   },
+   {
+    "a": 12,
+    "b": 16,
+    "threshold": 31,
+    "faces": 104
+   },
+   {
+    "a": 15,
+    "b": 18,
+    "threshold": 31,
+    "faces": 104
+   },
+   {
+    "a": 18,
+    "b": 16,
+    "threshold": 31,
+    "faces": 104
+   },
+   {
+    "a": 27,
+    "b": 26,
+    "threshold": 13,
+    "faces": 136
+   },
+   {
+    "a": 26,
+    "b": 25,
+    "threshold": 14,
+    "faces": 136
+   },
+   {
+    "a": 28,
+    "b": 27,
+    "threshold": 14,
+    "faces": 136
+   },
+   {
+    "a": 21,
+    "b": 19,
+    "threshold": 14,
+    "faces": 102
+   },
+   {
+    "a": 23,
+    "b": 19,
+    "threshold": 14,
+    "faces": 102
+   },
+   {
+    "a": 22,
+    "b": 20,
+    "threshold": 14,
+    "faces": 102
+   },
+   {
+    "a": 24,
+    "b": 20,
+    "threshold": 14,
+    "faces": 102
+   },
+   {
+    "a": 24,
+    "b": 22,
+    "threshold": 13,
+    "faces": 102
+   },
+   {
+    "a": 23,
+    "b": 21,
+    "threshold": 13,
+    "faces": 102
+   }
+  ],
+  "normals": [
+   {
+    "x": 24,
+    "y": 0,
+    "z": 18,
+    "flags": 31
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": 18,
+    "flags": 158
+   },
+   {
+    "x": 24,
+    "y": 0,
+    "z": 12,
+    "flags": 31
+   },
+   {
+    "x": -24,
+    "y": 0,
+    "z": 12,
+    "flags": 158
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "z": 10,
+    "flags": 31
+   },
+   {
+    "x": -10,
+    "y": 0,
+    "z": 10,
+    "flags": 158
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -40,
+    "flags": 63
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "z": 1,
+    "flags": 31
+   },
+   {
+    "x": 0,
+    "y": -10,
+    "z": 1,
+    "flags": 94
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Fighter2",
+  "title": "Истребитель 2",
+  "description": "Дополнительный истребитель.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 2,
+  "collision": 30,
+  "laserChance": 152,
+  "vertexCount": 24,
+  "edgeCount": 30,
+  "normalCount": 12,
+  "maxSpeed": 34,
+  "maxEnergy": 140,
+  "bounty": 100,
+  "launchMask": 2,
+  "dotDistance": 23,
+  "verticesOffset": 2484,
+  "edgesOffset": 2607,
+  "normalsOffset": 2583,
+  "flags": 140,
+  "normalScale": 1,
+  "laserVertex": 22,
+  "rating": 335,
+  "vertices": [
+   {
+    "x": 19,
+    "y": 10,
+    "z": 45,
+    "flags": 31,
+    "faces": [
+     1,
+     154
+    ]
+   },
+   {
+    "x": -19,
+    "y": 10,
+    "z": 45,
+    "flags": 158,
+    "faces": [
+     2,
+     154
+    ]
+   },
+   {
+    "x": 19,
+    "y": -10,
+    "z": 45,
+    "flags": 94,
+    "faces": [
+     1,
+     154
+    ]
+   },
+   {
+    "x": -19,
+    "y": -10,
+    "z": 45,
+    "flags": 222,
+    "faces": [
+     2,
+     255
+    ]
+   },
+   {
+    "x": 21,
+    "y": 8,
+    "z": 30,
+    "flags": 31,
+    "faces": [
+     19,
+     154
+    ]
+   },
+   {
+    "x": -21,
+    "y": 8,
+    "z": 30,
+    "flags": 158,
+    "faces": [
+     36,
+     154
+    ]
+   },
+   {
+    "x": 21,
+    "y": -8,
+    "z": 30,
+    "flags": 94,
+    "faces": [
+     19,
+     154
+    ]
+   },
+   {
+    "x": -21,
+    "y": -8,
+    "z": 30,
+    "flags": 222,
+    "faces": [
+     36,
+     154
+    ]
+   },
+   {
+    "x": 25,
+    "y": 5,
+    "z": 5,
+    "flags": 31,
+    "faces": [
+     53,
+     154
+    ]
+   },
+   {
+    "x": -25,
+    "y": 5,
+    "z": 5,
+    "flags": 158,
+    "faces": [
+     70,
+     154
+    ]
+   },
+   {
+    "x": 25,
+    "y": -5,
+    "z": 5,
+    "flags": 94,
+    "faces": [
+     53,
+     154
+    ]
+   },
+   {
+    "x": -25,
+    "y": -5,
+    "z": 5,
+    "flags": 222,
+    "faces": [
+     70,
+     154
+    ]
+   },
+   {
+    "x": 35,
+    "y": 2,
+    "z": -20,
+    "flags": 63,
+    "faces": [
+     55,
+     154
+    ]
+   },
+   {
+    "x": -35,
+    "y": 2,
+    "z": -20,
+    "flags": 190,
+    "faces": [
+     104,
+     154
+    ]
+   },
+   {
+    "x": 35,
+    "y": -2,
+    "z": -20,
+    "flags": 126,
+    "faces": [
+     55,
+     154
+    ]
+   },
+   {
+    "x": -35,
+    "y": -2,
+    "z": -20,
+    "flags": 254,
+    "faces": [
+     104,
+     154
+    ]
+   },
+   {
+    "x": 45,
+    "y": 0,
+    "z": -35,
+    "flags": 63,
+    "faces": [
+     119,
+     154
+    ]
+   },
+   {
+    "x": -45,
+    "y": 0,
+    "z": -35,
+    "flags": 190,
+    "faces": [
+     136,
+     154
+    ]
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "z": -30,
+    "flags": 63,
+    "faces": [
+     154,
+     171
+    ]
+   },
+   {
+    "x": -25,
+    "y": 0,
+    "z": -30,
+    "flags": 190,
+    "faces": [
+     154,
+     171
+    ]
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "z": -28,
+    "flags": 63,
+    "faces": [
+     154,
+     171
+    ]
+   },
+   {
+    "x": 0,
+    "y": -6,
+    "z": -28,
+    "flags": 126,
+    "faces": [
+     154,
+     171
+    ]
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 45,
+    "flags": 31,
+    "faces": [
+     0,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "z": 30,
+    "flags": 29,
+    "faces": [
+     153,
+     153
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 9
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 2
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "threshold": 31,
+    "faces": 10
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 25
+   },
+   {
+    "a": 6,
+    "b": 2,
+    "threshold": 31,
+    "faces": 26
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "threshold": 31,
+    "faces": 41
+   },
+   {
+    "a": 7,
+    "b": 3,
+    "threshold": 31,
+    "faces": 42
+   },
+   {
+    "a": 8,
+    "b": 4,
+    "threshold": 31,
+    "faces": 57
+   },
+   {
+    "a": 9,
+    "b": 5,
+    "threshold": 31,
+    "faces": 73
+   },
+   {
+    "a": 10,
+    "b": 6,
+    "threshold": 31,
+    "faces": 58
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "threshold": 31,
+    "faces": 74
+   },
+   {
+    "a": 12,
+    "b": 8,
+    "threshold": 31,
+    "faces": 89
+   },
+   {
+    "a": 13,
+    "b": 9,
+    "threshold": 31,
+    "faces": 105
+   },
+   {
+    "a": 14,
+    "b": 10,
+    "threshold": 31,
+    "faces": 90
+   },
+   {
+    "a": 15,
+    "b": 11,
+    "threshold": 31,
+    "faces": 106
+   },
+   {
+    "a": 12,
+    "b": 16,
+    "threshold": 31,
+    "faces": 121
+   },
+   {
+    "a": 14,
+    "b": 16,
+    "threshold": 31,
+    "faces": 122
+   },
+   {
+    "a": 13,
+    "b": 17,
+    "threshold": 31,
+    "faces": 137
+   },
+   {
+    "a": 15,
+    "b": 17,
+    "threshold": 31,
+    "faces": 138
+   },
+   {
+    "a": 18,
+    "b": 16,
+    "threshold": 31,
+    "faces": 154
+   },
+   {
+    "a": 19,
+    "b": 17,
+    "threshold": 31,
+    "faces": 154
+   },
+   {
+    "a": 20,
+    "b": 18,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 20,
+    "b": 19,
+    "threshold": 31,
+    "faces": 155
+   },
+   {
+    "a": 21,
+    "b": 18,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 21,
+    "b": 19,
+    "threshold": 31,
+    "faces": 171
+   },
+   {
+    "a": 1,
+    "b": 22,
+    "threshold": 29,
+    "faces": 0
+   },
+   {
+    "a": 0,
+    "b": 22,
+    "threshold": 29,
+    "faces": 0
+   },
+   {
+    "a": 1,
+    "b": 23,
+    "threshold": 29,
+    "faces": 153
+   },
+   {
+    "a": 0,
+    "b": 23,
+    "threshold": 29,
+    "faces": 153
+   }
+  ],
+  "normals": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 90,
+    "flags": 31
+   },
+   {
+    "x": 46,
+    "y": 0,
+    "z": 18,
+    "flags": 31
+   },
+   {
+    "x": -46,
+    "y": 0,
+    "z": 18,
+    "flags": 158
+   },
+   {
+    "x": 46,
+    "y": 0,
+    "z": 18,
+    "flags": 30
+   },
+   {
+    "x": -46,
+    "y": 0,
+    "z": 18,
+    "flags": 158
+   },
+   {
+    "x": 46,
+    "y": 0,
+    "z": 18,
+    "flags": 30
+   },
+   {
+    "x": -46,
+    "y": 0,
+    "z": 18,
+    "flags": 158
+   },
+   {
+    "x": 46,
+    "y": 0,
+    "z": 18,
+    "flags": 30
+   },
+   {
+    "x": -46,
+    "y": 0,
+    "z": 18,
+    "flags": 158
+   },
+   {
+    "x": 0,
+    "y": 80,
+    "z": -5,
+    "flags": 63
+   },
+   {
+    "x": 0,
+    "y": -80,
+    "z": -5,
+    "flags": 126
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": -60,
+    "flags": 63
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Krait",
+  "title": "Krait",
+  "description": "Krait — лёгкий пиратский перехватчик.",
+  "class": 0,
+  "catalogFlags": 0,
+  "cargo": 1,
+  "collision": 60,
+  "laserChance": 110,
+  "vertexCount": 17,
+  "edgeCount": 21,
+  "normalCount": 6,
+  "maxSpeed": 30,
+  "maxEnergy": 80,
+  "bounty": 20,
+  "launchMask": 0,
+  "dotDistance": 20,
+  "verticesOffset": 2633,
+  "edgesOffset": 2723,
+  "normalsOffset": 2711,
+  "flags": 140,
+  "normalScale": 1,
+  "laserVertex": 0,
+  "rating": 320,
+  "vertices": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 96,
+    "flags": 31,
+    "faces": [
+     1,
+     255
+    ]
+   },
+   {
+    "x": 0,
+    "y": 18,
+    "z": -48,
+    "flags": 63,
+    "faces": [
+     3,
+     69
+    ]
+   },
+   {
+    "x": 0,
+    "y": -18,
+    "z": -48,
+    "flags": 126,
+    "faces": [
+     18,
+     69
+    ]
+   },
+   {
+    "x": 90,
+    "y": 0,
+    "z": -3,
+    "flags": 63,
+    "faces": [
+     1,
+     255
+    ]
+   },
+   {
+    "x": -90,
+    "y": 0,
+    "z": -3,
+    "flags": 190,
+    "faces": [
+     35,
+     85
+    ]
+   },
+   {
+    "x": 90,
+    "y": 0,
+    "z": 87,
+    "flags": 31,
+    "faces": [
+     1,
+     17
+    ]
+   },
+   {
+    "x": -90,
+    "y": 0,
+    "z": 87,
+    "flags": 158,
+    "faces": [
+     35,
+     51
+    ]
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "z": 53,
+    "flags": 9,
+    "faces": [
+     0,
+     51
+    ]
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "z": 38,
+    "flags": 7,
+    "faces": [
+     0,
+     51
+    ]
+   },
+   {
+    "x": -18,
+    "y": 7,
+    "z": 19,
+    "flags": 137,
+    "faces": [
+     51,
+     51
+    ]
+   },
+   {
+    "x": 18,
+    "y": 7,
+    "z": 19,
+    "flags": 8,
+    "faces": [
+     0,
+     0
+    ]
+   },
+   {
+    "x": 18,
+    "y": 11,
+    "z": -39,
+    "flags": 41,
+    "faces": [
+     68,
+     68
+    ]
+   },
+   {
+    "x": 18,
+    "y": -11,
+    "z": -39,
+    "flags": 104,
+    "faces": [
+     68,
+     68
+    ]
+   },
+   {
+    "x": -18,
+    "y": -11,
+    "z": -39,
+    "flags": 232,
+    "faces": [
+     85,
+     85
+    ]
+   },
+   {
+    "x": -18,
+    "y": 11,
+    "z": -39,
+    "flags": 168,
+    "faces": [
+     85,
+     85
+    ]
+   },
+   {
+    "x": 36,
+    "y": 0,
+    "z": -30,
+    "flags": 41,
+    "faces": [
+     68,
+     68
+    ]
+   },
+   {
+    "x": -36,
+    "y": 0,
+    "z": -30,
+    "flags": 168,
+    "faces": [
+     85,
+     85
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": 1,
+    "b": 0,
+    "threshold": 31,
+    "faces": 3
+   },
+   {
+    "a": 2,
+    "b": 0,
+    "threshold": 31,
+    "faces": 18
+   },
+   {
+    "a": 3,
+    "b": 0,
+    "threshold": 31,
+    "faces": 1
+   },
+   {
+    "a": 4,
+    "b": 0,
+    "threshold": 31,
+    "faces": 35
+   },
+   {
+    "a": 4,
+    "b": 1,
+    "threshold": 31,
+    "faces": 53
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "threshold": 31,
+    "faces": 37
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "threshold": 31,
+    "faces": 20
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "threshold": 31,
+    "faces": 4
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "threshold": 30,
+    "faces": 1
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "threshold": 30,
+    "faces": 35
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "threshold": 8,
+    "faces": 69
+   },
+   {
+    "a": 10,
+    "b": 7,
+    "threshold": 9,
+    "faces": 0
+   },
+   {
+    "a": 10,
+    "b": 8,
+    "threshold": 6,
+    "faces": 0
+   },
+   {
+    "a": 9,
+    "b": 7,
+    "threshold": 9,
+    "faces": 51
+   },
+   {
+    "a": 9,
+    "b": 8,
+    "threshold": 6,
+    "faces": 51
+   },
+   {
+    "a": 15,
+    "b": 11,
+    "threshold": 8,
+    "faces": 68
+   },
+   {
+    "a": 15,
+    "b": 12,
+    "threshold": 8,
+    "faces": 68
+   },
+   {
+    "a": 12,
+    "b": 11,
+    "threshold": 7,
+    "faces": 68
+   },
+   {
+    "a": 13,
+    "b": 14,
+    "threshold": 7,
+    "faces": 85
+   },
+   {
+    "a": 13,
+    "b": 16,
+    "threshold": 8,
+    "faces": 85
+   },
+   {
+    "a": 14,
+    "b": 16,
+    "threshold": 8,
+    "faces": 85
+   }
+  ],
+  "normals": [
+   {
+    "x": 3,
+    "y": 24,
+    "z": 3,
+    "flags": 31
+   },
+   {
+    "x": 3,
+    "y": -24,
+    "z": 3,
+    "flags": 94
+   },
+   {
+    "x": -3,
+    "y": -24,
+    "z": 3,
+    "flags": 222
+   },
+   {
+    "x": -3,
+    "y": 24,
+    "z": 3,
+    "flags": 158
+   },
+   {
+    "x": 38,
+    "y": 0,
+    "z": -77,
+    "flags": 63
+   },
+   {
+    "x": -38,
+    "y": 0,
+    "z": -77,
+    "flags": 190
+   }
+  ]
+ }
+]

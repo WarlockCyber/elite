@@ -1,0 +1,270 @@
+{
+ "goods": [
+  {
+   "id": "food",
+   "en": "FOOD",
+   "ru": "Продовольствие",
+   "unit": "т",
+   "price": 19,
+   "economy": 130,
+   "stock": 6,
+   "randomMask": 1
+  },
+  {
+   "id": "textiles",
+   "en": "TEXTILES",
+   "ru": "Текстиль",
+   "unit": "т",
+   "price": 20,
+   "economy": 129,
+   "stock": 10,
+   "randomMask": 3
+  },
+  {
+   "id": "radioactives",
+   "en": "RADIOACTIVES",
+   "ru": "Радиоактивные материалы",
+   "unit": "т",
+   "price": 65,
+   "economy": 131,
+   "stock": 2,
+   "randomMask": 7
+  },
+  {
+   "id": "slaves",
+   "en": "SLAVES",
+   "ru": "Рабы",
+   "unit": "т",
+   "price": 40,
+   "economy": 133,
+   "stock": 226,
+   "randomMask": 31
+  },
+  {
+   "id": "liquor",
+   "en": "LIQUOR/WINES",
+   "ru": "Алкоголь и вина",
+   "unit": "т",
+   "price": 83,
+   "economy": 133,
+   "stock": 251,
+   "randomMask": 15
+  },
+  {
+   "id": "luxuries",
+   "en": "LUXURIES",
+   "ru": "Предметы роскоши",
+   "unit": "т",
+   "price": 196,
+   "economy": 8,
+   "stock": 54,
+   "randomMask": 3
+  },
+  {
+   "id": "narcotics",
+   "en": "NARCOTICS",
+   "ru": "Наркотики",
+   "unit": "т",
+   "price": 235,
+   "economy": 29,
+   "stock": 8,
+   "randomMask": 120
+  },
+  {
+   "id": "computers",
+   "en": "COMPUTERS",
+   "ru": "Компьютеры",
+   "unit": "т",
+   "price": 154,
+   "economy": 14,
+   "stock": 56,
+   "randomMask": 3
+  },
+  {
+   "id": "machinery",
+   "en": "MACHINERY",
+   "ru": "Промышленное оборудование",
+   "unit": "т",
+   "price": 117,
+   "economy": 6,
+   "stock": 40,
+   "randomMask": 7
+  },
+  {
+   "id": "alloys",
+   "en": "ALLOYS",
+   "ru": "Сплавы",
+   "unit": "т",
+   "price": 78,
+   "economy": 1,
+   "stock": 17,
+   "randomMask": 31
+  },
+  {
+   "id": "firearms",
+   "en": "FIREARMS",
+   "ru": "Огнестрельное оружие",
+   "unit": "т",
+   "price": 124,
+   "economy": 13,
+   "stock": 29,
+   "randomMask": 7
+  },
+  {
+   "id": "furs",
+   "en": "FURS",
+   "ru": "Меха",
+   "unit": "т",
+   "price": 176,
+   "economy": 137,
+   "stock": 220,
+   "randomMask": 63
+  },
+  {
+   "id": "minerals",
+   "en": "MINERALS",
+   "ru": "Минералы",
+   "unit": "т",
+   "price": 32,
+   "economy": 129,
+   "stock": 53,
+   "randomMask": 3
+  },
+  {
+   "id": "gold",
+   "en": "GOLD",
+   "ru": "Золото",
+   "unit": "кг",
+   "price": 97,
+   "economy": 161,
+   "stock": 66,
+   "randomMask": 7
+  },
+  {
+   "id": "platinum",
+   "en": "PLATINUM",
+   "ru": "Платина",
+   "unit": "кг",
+   "price": 171,
+   "economy": 162,
+   "stock": 55,
+   "randomMask": 31
+  },
+  {
+   "id": "gemstones",
+   "en": "GEM-STONES",
+   "ru": "Драгоценные камни",
+   "unit": "г",
+   "price": 45,
+   "economy": 193,
+   "stock": 250,
+   "randomMask": 15
+  },
+  {
+   "id": "alienItems",
+   "en": "ALIEN ITEMS",
+   "ru": "Инопланетные предметы",
+   "unit": "т",
+   "price": 53,
+   "economy": 15,
+   "stock": 192,
+   "randomMask": 7
+  }
+ ],
+ "equipment": [
+  {
+   "id": 1,
+   "key": "fuel",
+   "name": "Топливо (полный бак)",
+   "priceTenths": 0
+  },
+  {
+   "id": 2,
+   "key": "missile",
+   "name": "Ракета",
+   "priceTenths": 300
+  },
+  {
+   "id": 3,
+   "key": "largeCargo",
+   "name": "Большой грузовой отсек",
+   "priceTenths": 4000
+  },
+  {
+   "id": 4,
+   "key": "ecm",
+   "name": "Система E.C.M.",
+   "priceTenths": 6000
+  },
+  {
+   "id": 5,
+   "key": "extraPulse",
+   "name": "Дополнительные импульсные лазеры",
+   "priceTenths": 4000
+  },
+  {
+   "id": 6,
+   "key": "extraBeam",
+   "name": "Дополнительные лучевые лазеры",
+   "priceTenths": 10000
+  },
+  {
+   "id": 7,
+   "key": "fuelScoops",
+   "name": "Топливный ковш",
+   "priceTenths": 5250
+  },
+  {
+   "id": 8,
+   "key": "escapePod",
+   "name": "Спасательная капсула",
+   "priceTenths": 10000
+  },
+  {
+   "id": 9,
+   "key": "energyBomb",
+   "name": "Энергетическая бомба",
+   "priceTenths": 9000
+  },
+  {
+   "id": 10,
+   "key": "energyUnit",
+   "name": "Энергетический блок",
+   "priceTenths": 15000
+  },
+  {
+   "id": 11,
+   "key": "dockComputer",
+   "name": "Стыковочный компьютер",
+   "priceTenths": 15000
+  },
+  {
+   "id": 12,
+   "key": "galacticDrive",
+   "name": "Галактический гиперпривод",
+   "priceTenths": 50000
+  },
+  {
+   "id": 13,
+   "key": "militaryLaser",
+   "name": "Военный лазер",
+   "priceTenths": 60000
+  },
+  {
+   "id": 14,
+   "key": "miningLaser",
+   "name": "Добывающий лазер",
+   "priceTenths": 8000
+  },
+  {
+   "id": 15,
+   "key": "special",
+   "name": "Супер лазер",
+   "priceTenths": 330
+  }
+ ],
+ "maxFuel": 70,
+ "maxMissiles": 4,
+ "baseCargo": 20,
+ "largeCargoBonus": 15
+}

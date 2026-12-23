@@ -1,0 +1,53 @@
+{
+ "syllables": [
+  "AL",
+  "LE",
+  "XE",
+  "GE",
+  "ZA",
+  "CE",
+  "BI",
+  "SO",
+  "US",
+  "ES",
+  "AR",
+  "MA",
+  "IN",
+  "DI",
+  "RE",
+  "A?",
+  "ER",
+  "AT",
+  "EN",
+  "BE",
+  "RA",
+  "LA",
+  "VE",
+  "TI",
+  "ED",
+  "OR",
+  "QU",
+  "AN",
+  "TE",
+  "IS",
+  "RI",
+  "ON"
+ ],
+ "galaxySeed": [
+  82,
+  210,
+  66,
+  16,
+  154,
+  189
+ ],
+ "defaultGalaxy": 3,
+ "defaultSystemSeed": [
+  122,
+  58,
+  34,
+  59,
+  106,
+  71
+ ]
+}

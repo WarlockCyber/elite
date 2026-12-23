@@ -1,0 +1,25 @@
+{
+  "name": "elite3-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Веб-порт Elite 3 (кладовская версия ZX Spectrum) — современный рендер, TypeScript + WebGL2",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node scripts/e2e.mjs",
+    "check": "tsc --noEmit && vitest run && vite build",
+    "preview:lan": "vite preview --port 4173 --host",
+    "standalone": "npm run build && node scripts/build-standalone.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vitest": "^3.2.4"
+  }
+}

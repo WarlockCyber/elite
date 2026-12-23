@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#03040d" />
+    <title>ELITE 3 — редактор моделей</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23060818%27/%3E%3Cpath d=%27M32 8 L56 52 L32 42 L8 52 Z%27 fill=%27%236fe3ff%27/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="editor-root" class="ed">
+      <header class="ed-header">
+        <div class="ed-title-block">
+          <div class="ed-kicker">ELITE 3 · РЕДАКТОР МОДЕЛЕЙ</div>
+          <h1>Редактор кораблей и объектов</h1>
+        </div>
+        <nav class="ed-nav">
+          <a class="ed-link" href="./objects.html">Каталог моделей</a>
+          <a class="ed-link" href="./index.html">← В игру</a>
+        </nav>
+      </header>
+      <main class="ed-layout">
+        <aside class="ed-side">
+          <section class="ed-box">
+            <h3>Загрузить модель</h3>
+            <p class="ed-note">Форматы: Wavefront <b>.obj</b>, STL (ASCII/бинарный, <b>.stl</b>) и родной <b>.ship.json</b> из этого редактора.</p>
+            <label class="ed-label" for="ed-orientation">Ориентация файла</label>
+            <select id="ed-orientation" class="ed-input">
+              <option value="y-up">Y вверх (OBJ, большинство STL)</option>
+              <option value="z-up">Z вверх (STL для 3D-печати)</option>
+              <option value="identity">Как есть (координаты игры)</option>
+            </select>
+            <label class="ed-label" for="ed-radius">Радиус модели, ед.</label>
+            <input id="ed-radius" class="ed-input" type="number" min="0.05" max="6" step="0.05" value="1" />
+            <label class="ed-file-btn">
+              <input id="ed-file" type="file" accept=".obj,.stl,.json,.ship.json" />
+              <span>Выбрать файл…</span>
+            </label>
+            <div class="ed-hint" id="ed-import-status">Файл не выбран</div>
+            <div class="ed-hint ed-import-target" id="ed-import-target">Файл создаст новую пользовательскую модель</div>
+            <button id="ed-flip" class="ed-btn ed-btn-sm" type="button" disabled>Перевернуть нормали</button>
+          </section>
+          <section class="ed-box">
+            <h3>Существующие объекты <span id="ed-builtin-count" class="ed-count"></span></h3>
+            <p class="ed-note">Выберите встроенный корабль, станцию или объект — затем загрузите .obj/.stl/.ship.json, чтобы заменить его модель. Характеристики и id сохранятся, изменения можно сохранить и сбросить.</p>
+            <input id="ed-builtin-search" class="ed-input ed-builtin-search" type="search" placeholder="Поиск: Cobra, станция, шахта…" />
+            <div id="ed-builtin" class="ed-models ed-builtin-list"><div class="ed-note">Загрузка списка…</div></div>
+          </section>
+          <section class="ed-box">
+            <h3>Мои модели <span id="ed-models-count" class="ed-count"></span></h3>
+            <div id="ed-models" class="ed-models"><div class="ed-note">Пока нет сохранённых моделей</div></div>
+            <button id="ed-new" class="ed-btn ed-btn-sm" type="button">Новая модель (загрузить другой файл)</button>
+          </section>
+        </aside>
+
+        <section class="ed-stage">
+          <div class="ed-canvas-wrap" id="ed-canvas-wrap">
+            <canvas id="ed-canvas"></canvas>
+            <div class="ed-preview" id="ed-preview" title="Вид 5 в игре: камера сзади и сверху (FOV 48°, как в игре)">
+              <div class="ed-preview-title">ВИД 5 · В ИГРЕ</div>
+              <canvas id="ed-preview-canvas"></canvas>
+            </div>
+            <div class="ed-canvas-hint" id="ed-canvas-hint">Загрузите модель .obj, .stl или .ship.json слева</div>
+            <div class="ed-up-badge" title="Вверх экрана — ось −Y координат игры">↑ ВЕРХ</div>
+            <div class="ed-controls">
+              <div class="ed-seg">
+                <button id="ed-mode-view" class="ed-seg-btn active" type="button">Осмотр</button>
+                <button id="ed-mode-marker" class="ed-seg-btn" type="button">Ставить точки</button>
+              </div>
+              <select id="ed-marker-type" class="ed-input ed-input-sm" title="Тип точки">
+                <option value="exhaust">Сопло двигателя</option>
+                <option value="hardpoint">Турель / орудие</option>
+                <option value="hangar">Ангар / шлюз</option>
+                <option value="beacon">Маячок</option>
+              </select>
+              <button id="ed-reset" class="ed-chip" type="button">Сбросить вид</button>
+              <label class="ed-chip"><input type="checkbox" id="ed-autorotate" checked /> Автоповорот</label>
+              <label class="ed-chip"><input type="checkbox" id="ed-bbox" checked /> Габариты</label>
+            </div>
+          </div>
+          <div class="ed-rotate-row">
+            <span class="ed-note">Повернуть геометрию:</span>
+            <button class="ed-btn ed-btn-sm" type="button" data-rot="x">90° вокруг X</button>
+            <button class="ed-btn ed-btn-sm" type="button" data-rot="y">90° вокруг Y</button>
+            <button class="ed-btn ed-btn-sm" type="button" data-rot="z">90° вокруг Z</button>
+            <button class="ed-btn ed-btn-sm" type="button" id="ed-rescale">Применить радиус из поля слева</button>
+          </div>
+        </section>
+
+        <aside class="ed-panel">
+          <div id="ed-form-wrap" class="ed-form-hidden">
+            <section class="ed-box" id="ed-orient-box">
+              <h3>Ориентация: где у модели верх и нос</h3>
+              <p class="ed-note">Вверх экрана — ось <b>−Y</b> координат игры, вперёд (нос) — <b>+Z</b>. Если модель стоит «на попа» или лежит на боку, укажите, какая её ось сейчас смотрит вверх и куда направлен нос, — геометрия, сопла и точки повернутся.</p>
+              <div class="ed-row">
+                <div>
+                  <label class="ed-label" for="ed-up-axis">Верх модели смотрит вдоль</label>
+                  <select id="ed-up-axis" class="ed-input">
+                    <option value="-Y">−Y</option>
+                    <option value="+Y">+Y</option>
+                    <option value="+Z">+Z</option>
+                    <option value="-Z">−Z</option>
+                    <option value="+X">+X</option>
+                    <option value="-X">−X</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-fwd-axis">Нос модели смотрит вдоль</label>
+                  <select id="ed-fwd-axis" class="ed-input">
+                    <option value="+Z">+Z</option>
+                    <option value="-Z">−Z</option>
+                    <option value="+X">+X</option>
+                    <option value="-X">−X</option>
+                    <option value="+Y">+Y</option>
+                    <option value="-Y">−Y</option>
+                  </select>
+                </div>
+              </div>
+              <div class="ed-row" style="margin-top: 8px">
+                <button id="ed-apply-orient" class="ed-btn ed-btn-sm ed-btn-primary" type="button">Применить ориентацию</button>
+                <button id="ed-upright-y" class="ed-btn ed-btn-sm" type="button" title="Верх модели — +Y (Y вверх), нос — +Z">Выпрямить: верх +Y, нос +Z</button>
+              </div>
+              <div class="ed-hint" id="ed-orient-state">Сейчас: верх −Y (экран), нос +Z</div>
+            </section>
+            <section class="ed-box">
+              <h3>Описание</h3>
+              <label class="ed-label" for="ed-title">Название (title)</label>
+              <input id="ed-title" class="ed-input" type="text" maxlength="60" />
+              <label class="ed-label" for="ed-name">Системное имя (name)</label>
+              <input id="ed-name" class="ed-input" type="text" maxlength="40" />
+              <label class="ed-label" for="ed-desc">Описание</label>
+              <textarea id="ed-desc" class="ed-input" rows="3" maxlength="400"></textarea>
+              <div class="ed-row">
+                <div>
+                  <label class="ed-label" for="ed-faction">Фракция</label>
+                  <select id="ed-faction" class="ed-input">
+                    <option value="trade">Торговая лига</option>
+                    <option value="empire">Галактическая империя</option>
+                    <option value="pirates">Пираты</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-role">Роль</label>
+                  <select id="ed-role" class="ed-input">
+                    <option value="trader">Торговец</option>
+                    <option value="combat">Боевой</option>
+                    <option value="explorer">Исследователь</option>
+                    <option value="liner">Лайнер</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="ed-box">
+              <h3>Характеристики и размеры</h3>
+              <div class="ed-grid2">
+                <div>
+                  <label class="ed-label" for="ed-speed">Скорость (maxSpeed)</label>
+                  <input id="ed-speed" class="ed-input" type="number" min="0" max="255" step="1" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-energy">Энергия (maxEnergy)</label>
+                  <input id="ed-energy" class="ed-input" type="number" min="20" max="254" step="1" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-laser">Шанс лазера</label>
+                  <input id="ed-laser" class="ed-input" type="number" min="0" max="255" step="1" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-rating">Рейтинг</label>
+                  <input id="ed-rating" class="ed-input" type="number" min="0" max="10000" step="10" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-bounty">Премия (bounty)</label>
+                  <input id="ed-bounty" class="ed-input" type="number" min="0" max="255" step="1" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-cargo">Груз при уничтожении</label>
+                  <input id="ed-cargo" class="ed-input" type="number" min="0" max="15" step="1" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-collision">Радиус столкновения, ед.</label>
+                  <input id="ed-collision" class="ed-input" type="number" min="0.06" max="1" step="0.01" />
+                </div>
+                <div>
+                  <label class="ed-label" for="ed-launch">Ракеты (launchMask)</label>
+                  <input id="ed-launch" class="ed-input" type="number" min="0" max="7" step="1" />
+                </div>
+              </div>
+              <div class="ed-stats" id="ed-stats"></div>
+            </section>
+
+            <section class="ed-box">
+              <h3>Точки модели</h3>
+              <p class="ed-note">Включите «Ставить точки», выберите тип и кликните по поверхности модели. Направление сопла задаётся численно (X/Y/Z) или кнопками.</p>
+              <div id="ed-markers"></div>
+            </section>
+
+            <section class="ed-box">
+              <div class="ed-actions">
+                <button id="ed-save" class="ed-btn ed-btn-primary" type="button">Сохранить модель</button>
+                <button id="ed-play" class="ed-btn" type="button">Сохранить и сделать кораблём игрока</button>
+                <button id="ed-export" class="ed-btn" type="button">Экспорт .ship.json</button>
+                <button id="ed-delete" class="ed-btn ed-btn-danger" type="button">Удалить модель</button>
+              </div>
+              <div id="ed-status" class="ed-status"></div>
+            </section>
+          </div>
+          <div id="ed-empty" class="ed-box">
+            <h3>Нет открытой модели</h3>
+            <p class="ed-note">Загрузите .obj или .stl в разделе «Загрузить модель» — построится 3D-модель с характеристиками и точками (сопла, турели, ангары, маячки). Или откройте сохранённую модель из списка слева.</p>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="/src/editor/editor.ts"></script>
+  </body>
+</html>

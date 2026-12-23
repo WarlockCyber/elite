@@ -1,0 +1,546 @@
+[
+ {
+  "name": "Sidewinder",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Sidewinder",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/8/84/Sidewinder_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160117195004&path-prefix=ru",
+  "localImage": "docs/ship-images/sidewinder.png",
+  "models": [
+   {
+    "label": "Sketchfab: ED Sidewinder (CC BY, скачиваемая)",
+    "url": "https://sketchfab.com/3d-models/ed-sidewinder-5a9602e3e56f4861aed81e51b05ed5da"
+   },
+   {
+    "label": "Sketchfab: Elite Dangerous Sidewinder V2 (CC BY)",
+    "url": "https://sketchfab.com/3d-models/elite-dangerous-sidewinder-v2-b024eb0553ad433890489a562bb73109"
+   },
+   {
+    "label": "Sketchfab: Sidewinder Mk I (CC BY)",
+    "url": "https://sketchfab.com/3d-models/sidewinder-mk-i-dca8327b5cab4697b4b7075208cfdb34"
+   },
+   {
+    "label": "Printables: Sidewinder 2 Part",
+    "url": "https://www.printables.com/model/24839-sidewinder-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Eagle Mk. II",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Eagle",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/f/f9/Eagle_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160130132616&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Eagle 2 Part",
+    "url": "https://www.printables.com/model/24825-eagle-2-part-elite-dangerous"
+   },
+   {
+    "label": "Sketchfab: Eagle mark II (только просмотр)",
+    "url": "https://sketchfab.com/3d-models/eagle-mark-ii-c49546c163824796b215cfa1d41b5655"
+   }
+  ]
+ },
+ {
+  "name": "Hauler",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Hauler",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/1/1a/Hauler_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160130160441&path-prefix=ru",
+  "localImage": "docs/ship-images/hauler.png",
+  "models": [
+   {
+    "label": "Printables: Hauler Multi Colour/Material",
+    "url": "https://www.printables.com/model/24895-hauler-multi-colourmaterial-elite-dangerous"
+   },
+   {
+    "label": "Sketchfab: ED Hauler V2 (CC BY)",
+    "url": "https://sketchfab.com/3d-models/ed-hauler-v2-4ca3c3600c1c4015a1b2fb62e26fd194"
+   }
+  ]
+ },
+ {
+  "name": "Adder",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Adder",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/0/0a/Adder_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20151226215259&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Adder 2 Part",
+    "url": "https://www.printables.com/model/24826-adder-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Imperial Eagle",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Imperial_Eagle",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/6/68/Imperial_Eagle_in-game.png/revision/latest/scale-to-width-down/640?cb=20160420202518&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Sketchfab: Imperial Eagle Spaceship (только просмотр)",
+    "url": "https://sketchfab.com/3d-models/imperial-eagle-spaceship-e9ae31158c7a4f1590d795e02980ff06"
+   }
+  ]
+ },
+ {
+  "name": "Viper Mk. III",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Viper_Mk_III",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/6/63/Viper_MkIII_18-01-2015.jpg/revision/latest/scale-to-width-down/640?cb=20150118095442&path-prefix=ru",
+  "localImage": "docs/ship-images/viper-mk-iii.jpg",
+  "models": [
+   {
+    "label": "Printables: Viper Mk3 2 Part",
+    "url": "https://www.printables.com/model/24827-viper-mk3-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Cobra Mk. III",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Cobra_Mk_III",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/3/3a/Cobra4.jpg/revision/latest?cb=20150524083120&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Cobra MKIII Elite Dangerous",
+    "url": "https://makerworld.com/en/models/959764-cobra-mkiii-elite-dangerous"
+   },
+   {
+    "label": "MakerWorld: Levitating Cobra Mk3",
+    "url": "https://makerworld.com/en/models/1039718-elite-dangerous-levitating-cobra-mk3"
+   },
+   {
+    "label": "Sketchfab: Cobra MK - 3 (CC BY)",
+    "url": "https://sketchfab.com/3d-models/cobra-mk-3-b9f56af5e61f4d96b67c5da6aa2a2f76"
+   }
+  ]
+ },
+ {
+  "name": "Viper Mk. IV",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Viper_Mk_IV",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/3/3f/Viper_MK_IV_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20151227163455&path-prefix=ru",
+  "localImage": "docs/ship-images/viper-mk-iv.png",
+  "models": [
+   {
+    "label": "Printables: Viper Mk4 2 Part",
+    "url": "https://www.printables.com/model/24829-viper-mk4-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Diamondback Scout",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Diamondback_Scout",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/6/6d/Diamondback01.png/revision/latest/scale-to-width-down/640?cb=20160205065035&path-prefix=ru",
+  "localImage": "docs/ship-images/diamondback-scout.png",
+  "models": [
+   {
+    "label": "Printables: Diamondback Scout 2 Part",
+    "url": "https://www.printables.com/model/24835-diamondback-scout-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Cobra Mk IV",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Cobra_MkIV",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/b/b8/Cobra_Mk4_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160130173231&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Cobra MKIV 2 Part",
+    "url": "https://www.printables.com/model/24874-cobra-mkiv-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Type-6 Transporter",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Type-6_Transporter",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/e/e9/Type-6_Transporter.jpg/revision/latest/scale-to-width-down/640?cb=20160425193529&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Thingiverse: Type-6 2 Part",
+    "url": "https://www.thingiverse.com/thing:3365219"
+   }
+  ]
+ },
+ {
+  "name": "Dolphin",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Dolphin",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/6/6a/EliteDangerous_Dolphin_2017-03-15.png/revision/latest/scale-to-width-down/640?cb=20170315003353&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Dolphin 2 Part",
+    "url": "https://www.printables.com/model/24837-dolphin-2-part-elite-dangerous"
+   },
+   {
+    "label": "Thingiverse: Dolphin 2 Part",
+    "url": "https://www.thingiverse.com/thing:3376313"
+   }
+  ]
+ },
+ {
+  "name": "Diamondback Explorer",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Diamondback_Explorer",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/b/ba/Diamondback_Explorer_01.png/revision/latest?cb=20150605152636&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Diamondback Explorer 2 Part",
+    "url": "https://www.printables.com/model/24857-diamondback-explorer-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Imperial Courier",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Imperial_Courier",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/0/0d/ISCourier.png/revision/latest?cb=20150814080801&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Imperial Courier 2 Part",
+    "url": "https://www.printables.com/model/24864-imperial-courier-2-part-elite-dangerous"
+   },
+   {
+    "label": "Sketchfab: Imperial Courier (только просмотр)",
+    "url": "https://sketchfab.com/3d-models/imperial-courier-01097373903a4d72ae98bb7f32ff8096"
+   }
+  ]
+ },
+ {
+  "name": "Keelback",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Keelback",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/3/33/Keelback_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160124132547&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Keelback 2 Part",
+    "url": "https://www.printables.com/model/24848-keelback-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Asp Scout",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Asp_Scout",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/7/77/Asp_Scout_-_Profile.png/revision/latest/scale-to-width-down/640?cb=20170814185255&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: ASP Scout 2 Part",
+    "url": "https://www.printables.com/model/24871-asp-scout-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Vulture",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Vulture",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/3/3d/Vulture_-_Profile.png/revision/latest/scale-to-width-down/640?cb=20160422123107&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Vulture 2 Part",
+    "url": "https://www.printables.com/model/24850-vulture-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Asp Explorer",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Asp_Explorer",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/9/97/ASP_Explorer_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160124160210&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: ASP Explorer Model",
+    "url": "https://makerworld.com/en/models/1165147-asp-explorer-model-elite-dangerous"
+   },
+   {
+    "label": "Sketchfab: ASP Explorer (CC BY)",
+    "url": "https://sketchfab.com/3d-models/asp-explorer-e99c878811324a10b97bdd7cc846dbb3"
+   },
+   {
+    "label": "Sketchfab: Lakon ASP-E1 (CC BY-NC-SA)",
+    "url": "https://sketchfab.com/3d-models/lakon-asp-e1-explorer-community-model-wip-a651736885544f9bb5d0b889a6be4f28"
+   }
+  ]
+ },
+ {
+  "name": "Federal Dropship",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Federal_Dropship",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/b/bb/Federal_Dropship_-_main.jpg/revision/latest/scale-to-width-down/640?cb=20170211162818&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Federal Dropship 2 Part",
+    "url": "https://www.printables.com/model/24873-federal-dropship-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Type-7 Transporter",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Type-7_Transporter",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/a/a7/T7Transport.jpg/revision/latest?cb=20150814071606&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Type-7 Transporter COLOR PRINT",
+    "url": "https://www.printables.com/model/221697-type-7-transporter-color-print-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Alliance Chieftain",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Alliance_Chieftain",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/d/df/Chieftain-spaceship-Front.png/revision/latest/scale-to-width-down/640?cb=20180124191442&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Alliance Chieftain",
+    "url": "https://makerworld.com/en/models/1200440-alliance-chieftain-elite-dangerous"
+   },
+   {
+    "label": "MakerWorld: Alliance Chieftan",
+    "url": "https://makerworld.com/en/models/872261-alliance-chieftan-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Federal Oggoizh Ship",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Federal_Assault_Ship",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/e/e4/Federal_assault_ship.jpeg/revision/latest/scale-to-width-down/640?cb=20151207165502&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Federal Assault Ship 2 Part",
+    "url": "https://www.printables.com/model/24858-federal-assault-ship-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Imperial Clipper",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Imperial_Clipper",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/6/6e/Clipper3.jpg/revision/latest?cb=20150527070408&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Imperial Clipper 2 Part",
+    "url": "https://www.printables.com/model/24865-imperial-clipper-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Alliance Crusader",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Alliance_Crusader",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/2/2f/Alliance-Crusader-Ship.png/revision/latest/scale-to-width-down/640?cb=20180829121127&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Alliance Crusader - AMS",
+    "url": "https://makerworld.com/en/models/968906-alliance-crusader-ams-elite-dangerous"
+   },
+   {
+    "label": "MakerWorld: EliteDangerous ship [Alliance Crusader]",
+    "url": "https://makerworld.com/en/models/1664708-elitedangerous-ship-alliance-crusader"
+   }
+  ]
+ },
+ {
+  "name": "Alliance Challenger",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Alliance_Challenger",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/6/68/Alliance_Challenger.png/revision/latest/scale-to-width-down/640?cb=20180627072721&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Alliance Challenger 2 Part",
+    "url": "https://www.printables.com/model/24878-alliance-challenger-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Federal Gunship",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Federal_Gunship",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/8/89/Federal_Gunship.jpg/revision/latest/scale-to-width-down/640?cb=20170211183844&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Federal Gunship 2 Part",
+    "url": "https://www.printables.com/model/24870-federal-gunship-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Krait Phantom",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Krait_Phantom",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/d/de/Krait_Phantom.png/revision/latest/scale-to-width-down/640?cb=20181111180856&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Krait Phantom Elite Dangerous",
+    "url": "https://makerworld.com/en/models/2436133-krait-phantom-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Krait MkII",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Krait_Mk_II",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/7/76/Krait_MKII_flight_1_4K_Use_for_infographic.jpg/revision/latest/scale-to-width-down/640?cb=20180627081913&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Krait MKII",
+    "url": "https://makerworld.com/en/models/1220383-krait-mkii"
+   },
+   {
+    "label": "Printables: Krait MKII 2 Part",
+    "url": "https://www.printables.com/model/24867-krait-mkii-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Orca",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Orca",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/c/c8/Orca_2015_001.jpg/revision/latest/scale-to-width-down/640?cb=20150119072531&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Orca - AMS",
+    "url": "https://makerworld.com/en/models/1033710-orca-ams-elite-dangerous"
+   },
+   {
+    "label": "Printables: Orca 2 Part",
+    "url": "https://www.printables.com/model/24853-orca-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Fer-de-Lance",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Fer-de-Lance",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/9/9f/Ferdelance.jpg/revision/latest/scale-to-width-down/640?cb=20150527064635&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Fer De Lance 2 Part",
+    "url": "https://www.printables.com/model/24844-fer-de-lance-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Mamba",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Mamba",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/c/c0/Mamba.png/revision/latest/scale-to-width-down/640?cb=20181103195024&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Mamba 2 Part",
+    "url": "https://www.printables.com/model/24860-mamba-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Python",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Python",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/a/a6/Python_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20151208202109&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Python 2 Part",
+    "url": "https://www.printables.com/model/24843-python-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Type-9 Heavy",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Type-9_Heavy",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/7/70/T9heavy.jpg/revision/latest?cb=20150813100612&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Type-9 Heavy 2 Part",
+    "url": "https://www.printables.com/model/24859-type-9-heavy-2-part-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Beluga Liner",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Beluga_Liner",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/d/d3/Beluga_Liner_1.jpg/revision/latest/scale-to-width-down/640?cb=20161219185443&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Beluga Liner - AMS",
+    "url": "https://makerworld.com/en/models/1037178-beluga-liner-ams-elite-dangerous"
+   },
+   {
+    "label": "MakerWorld: Beluga Liner",
+    "url": "https://makerworld.com/en/models/1181364-beluga-liner-elite-dangerous"
+   }
+  ]
+ },
+ {
+  "name": "Type-10 Defender",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Type-10_Defender",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/2/29/Type-10_Defender.png/revision/latest/scale-to-width-down/640?cb=20171221075526&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Thingiverse: Type-10 Defender 2 Part",
+    "url": "https://www.thingiverse.com/thing:3845179"
+   }
+  ]
+ },
+ {
+  "name": "Anaconda",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Anaconda",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/5/5e/Anaconda09.jpg/revision/latest/scale-to-width-down/640?cb=20150526090059&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Elite Dangerous ships: Anaconda",
+    "url": "https://makerworld.com/en/models/389303-elite-dangerous-ships-anaconda"
+   },
+   {
+    "label": "Printables: Anaconda 2 Part",
+    "url": "https://www.printables.com/model/24819-anaconda-2-part-elite-dangerous"
+   },
+   {
+    "label": "Thingiverse: Elite Dangerous Anaconda",
+    "url": "https://www.thingiverse.com/thing:5416659"
+   }
+  ]
+ },
+ {
+  "name": "Federal Corvette",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Federal_Corvette",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/7/7a/Federal_Corvette_%D0%B2%D0%B8%D0%BA%D0%B8.png/revision/latest/scale-to-width-down/640?cb=20160307130515&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "MakerWorld: Elite Dangerous ships: Federal Corvette",
+    "url": "https://makerworld.com/en/models/434203-elite-dangerous-ships-federal-corvette"
+   },
+   {
+    "label": "MakerWorld: Federal Corvette",
+    "url": "https://makerworld.com/en/models/733197-federal-corvette"
+   },
+   {
+    "label": "Sketchfab: Federal Corvette (CC BY)",
+    "url": "https://sketchfab.com/3d-models/federal-corvette-53be2398eed14a6ab9a9195de98ff134"
+   },
+   {
+    "label": "Thingiverse: Federal Corvette 2 Part",
+    "url": "https://www.thingiverse.com/thing:3485024"
+   }
+  ]
+ },
+ {
+  "name": "Imperial Cutter",
+  "wiki": "https://elite-dangerous.fandom.com/ru/wiki/Imperial_Cutter",
+  "image": "https://static.wikia.nocookie.net/elite-dangerous/images/7/79/Imperial_Cutter_1.jpg/revision/latest/scale-to-width-down/640?cb=20151220150327&path-prefix=ru",
+  "localImage": null,
+  "models": [
+   {
+    "label": "Printables: Imperial Cutter 2 Part",
+    "url": "https://www.printables.com/model/24856-imperial-cutter-2-part-elite-dangerous"
+   },
+   {
+    "label": "Sketchfab: Imperial Cutter (только просмотр)",
+    "url": "https://sketchfab.com/3d-models/imperial-cutter-f9d5a0317ed248b3aa4f9049447eab2f"
+   }
+  ]
+ }
+]

@@ -1,0 +1,169 @@
+{
+ "newCommander": {
+  "name": "JAMESON",
+  "legalStatus": 0,
+  "rating": 0,
+  "rankState": 0,
+  "jumpCount": 0,
+  "jumpFlags": 0,
+  "galaxy": 0,
+  "cashHigh": 0,
+  "cashLow": 1000,
+  "marketRandom": 0,
+  "cargo": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "freeCargo": 20,
+  "lasers": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "fuel": 70,
+  "missiles": 3,
+  "equipment": {
+   "largeCargo": 0,
+   "ecm": 0,
+   "fuelScoops": 0,
+   "escapePod": 0,
+   "energyBomb": 0,
+   "energyUnit": 0,
+   "dockComputer": 0,
+   "galacticDrive": 0,
+   "shipUpgrade": 0
+  },
+  "galaxySeed": [
+   74,
+   90,
+   72,
+   2,
+   83,
+   183
+  ],
+  "systemSeed": [
+   56,
+   173,
+   156,
+   20,
+   29,
+   21
+  ],
+  "technology": 5,
+  "government": 3,
+  "marketStock": [
+   17,
+   18,
+   26,
+   14,
+   39,
+   8,
+   0,
+   0,
+   10,
+   25,
+   0,
+   0,
+   61,
+   14,
+   17,
+   12,
+   0
+  ],
+  "missionFlags": 0,
+  "mission3": 0,
+  "sunPosition": [
+   [
+    39,
+    8,
+    1
+   ],
+   [
+    42,
+    77,
+    143
+   ],
+   [
+    242,
+    136,
+    5
+   ]
+  ]
+ },
+ "saved": {
+  "QS1": {
+   "name": "QS1",
+   "legalStatus": 6,
+   "rating": 29349,
+   "cashHigh": 74,
+   "cashLow": 38,
+   "marketRandom": 98,
+   "fuel": 70,
+   "missiles": 4,
+   "galaxy": 0,
+   "galaxySeed": [
+    74,
+    90,
+    72,
+    2,
+    83,
+    183
+   ],
+   "systemSeed": [
+    128,
+    87,
+    160,
+    69,
+    13,
+    21
+   ],
+   "technology": 3,
+   "government": 4
+  },
+  "DEADLY": {
+   "name": "DEADLY",
+   "legalStatus": 3,
+   "rating": 29797,
+   "cashHigh": 73,
+   "cashLow": 9133,
+   "marketRandom": 170,
+   "fuel": 70,
+   "missiles": 4,
+   "galaxy": 0,
+   "galaxySeed": [
+    74,
+    90,
+    72,
+    2,
+    83,
+    183
+   ],
+   "systemSeed": [
+    64,
+    72,
+    112,
+    69,
+    45,
+    97
+   ],
+   "technology": 11,
+   "government": 6
+  }
+ }
+}
